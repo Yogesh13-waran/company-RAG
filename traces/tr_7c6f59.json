@@ -1,0 +1,79 @@
+{
+  "trace_id": "tr_7c6f59",
+  "question": "What is the home office peripheral stipend for interns?",
+  "user_role": "intern",
+  "access_filter": {
+    "role": "intern",
+    "chroma_where": {
+      "role_intern": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "hr_remote_work_policy:1",
+      "doc_id": "hr_remote_work_policy",
+      "semantic_score": 0.7968,
+      "bm25_score": 13.5427,
+      "rrf_score": 0.032787
+    },
+    {
+      "chunk_id": "hr_onboarding_guide:2",
+      "doc_id": "hr_onboarding_guide",
+      "semantic_score": 0.4326,
+      "bm25_score": 2.8586,
+      "rrf_score": 0.032002
+    },
+    {
+      "chunk_id": "hr_onboarding_guide:1",
+      "doc_id": "hr_onboarding_guide",
+      "semantic_score": 0.342,
+      "bm25_score": 4.1913,
+      "rrf_score": 0.031514
+    },
+    {
+      "chunk_id": "hr_remote_work_policy:0",
+      "doc_id": "hr_remote_work_policy",
+      "semantic_score": 0.4079,
+      "bm25_score": 2.3976,
+      "rrf_score": 0.031498
+    },
+    {
+      "chunk_id": "legal_code_of_conduct:0",
+      "doc_id": "legal_code_of_conduct",
+      "semantic_score": 0.3869,
+      "bm25_score": 1.0778,
+      "rrf_score": 0.03055
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=hr_remote_work_policy, chunk_id=hr_remote_work_policy:1, title=Hybrid and Remote Work Policy)\n[Hybrid and Remote Work Policy > Home Office Stipend]\nFull-time employees receive a one-time $1,000 home office equipment stipend. Interns receive a $250\nperipheral stipend.\n\n[2] (doc_id=hr_onboarding_guide, chunk_id=hr_onboarding_guide:2, title=New Hire and Intern Onboarding Guide)\n[New Hire and Intern Onboarding Guide > Buddy Program]\nEvery intern and new employee is paired with an onboarding buddy for their first 30 days.\n\n[3] (doc_id=hr_onboarding_guide, chunk_id=hr_onboarding_guide:1, title=New Hire and Intern Onboarding Guide)\n[New Hire and Intern Onboarding Guide > Office Wi-Fi and Tools]\nConnect to the corporate network 'CorpNet-5G' using your SSO credentials. Guest Wi-Fi 'CorpGuest' is available for visitors and resets every 24 hours.\n\n[4] (doc_id=hr_remote_work_policy, chunk_id=hr_remote_work_policy:0, title=Hybrid and Remote Work Policy)\n[Hybrid and Remote Work Policy > Core Collaboration Hours]\nAll team members, including interns, must be available online between 10:00 AM and 3:00 PM in their team's\nprimary time zone. Hybrid employees work from the office Tuesday through Thursday.\n\n[5] (doc_id=legal_code_of_conduct, chunk_id=legal_code_of_conduct:0, title=Company Code of Conduct and Ethics)\n[Company Code of Conduct and Ethics > Conflict of Interest]\nEmployees and interns must disclose any outside consulting work or financial interest exceeding 5% in a vendor or competitor to Legal.\n\nQuestion: What is the home office peripheral stipend for interns?"
+    }
+  ],
+  "response": {
+    "question": "What is the home office peripheral stipend for interns?",
+    "user_role": "intern",
+    "answer": "$250",
+    "citations": [
+      {
+        "ref": 1,
+        "doc_id": "hr_remote_work_policy",
+        "title": "Hybrid and Remote Work Policy",
+        "chunk_id": "hr_remote_work_policy:1",
+        "excerpt": "[Hybrid and Remote Work Policy > Home Office Stipend]\nFull-time employees receive a one-time $1,000 home office equipment stipend. Interns receive a $250\nperipheral stipend."
+      }
+    ],
+    "grounded": true,
+    "trace_id": "tr_7c6f59"
+  },
+  "latency_ms": {
+    "retrieval_ms": 14.3,
+    "llm_ms": 2661.24,
+    "total_ms": 2675.6
+  }
+}

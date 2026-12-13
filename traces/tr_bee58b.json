@@ -1,0 +1,71 @@
+{
+  "trace_id": "tr_bee58b",
+  "question": "Who is the CEO's favorite sports team?",
+  "user_role": "executive",
+  "access_filter": {
+    "role": "executive",
+    "chroma_where": {
+      "role_executive": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "hr_remote_work_policy:0",
+      "doc_id": "hr_remote_work_policy",
+      "semantic_score": 0.0874,
+      "bm25_score": 8.7357,
+      "rrf_score": 0.029727
+    },
+    {
+      "chunk_id": "fin_board_deck_summary:1",
+      "doc_id": "fin_board_deck_summary",
+      "semantic_score": 0.0916,
+      "bm25_score": 1.137,
+      "rrf_score": 0.027032
+    },
+    {
+      "chunk_id": "hr_executive_severance:0",
+      "doc_id": "hr_executive_severance",
+      "semantic_score": 0.1502,
+      "bm25_score": 0.0,
+      "rrf_score": 0.016393
+    },
+    {
+      "chunk_id": "hr_onboarding_guide:1",
+      "doc_id": "hr_onboarding_guide",
+      "semantic_score": 0.0,
+      "bm25_score": 2.5754,
+      "rrf_score": 0.016129
+    },
+    {
+      "chunk_id": "hr_salary_bands:0",
+      "doc_id": "hr_salary_bands",
+      "semantic_score": 0.1489,
+      "bm25_score": 0.0,
+      "rrf_score": 0.016129
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=hr_remote_work_policy, chunk_id=hr_remote_work_policy:0, title=Hybrid and Remote Work Policy)\n[Hybrid and Remote Work Policy > Core Collaboration Hours]\nAll team members, including interns, must be available online between 10:00 AM and 3:00 PM in their team's\nprimary time zone. Hybrid employees work from the office Tuesday through Thursday.\n\n[2] (doc_id=fin_board_deck_summary, chunk_id=fin_board_deck_summary:1, title=Q3 Board of Directors Financial Summary)\n[Q3 Board of Directors Financial Summary > Strategic M&A Reserve]\nThe Board approved a $25 million cash reserve for tuck-in AI tooling acquisitions.\n\n[3] (doc_id=hr_executive_severance, chunk_id=hr_executive_severance:0, title=Executive Severance and Retention Policy)\n[Executive Severance and Retention Policy > Severance Terms]\nVP-level and C-suite executives terminated without cause receive 9 months of base salary continuation and 12 months of COBRA coverage.\n\n[4] (doc_id=hr_onboarding_guide, chunk_id=hr_onboarding_guide:1, title=New Hire and Intern Onboarding Guide)\n[New Hire and Intern Onboarding Guide > Office Wi-Fi and Tools]\nConnect to the corporate network 'CorpNet-5G' using your SSO credentials. Guest Wi-Fi 'CorpGuest' is available for visitors and resets every 24 hours.\n\n[5] (doc_id=hr_salary_bands, chunk_id=hr_salary_bands:0, title=2026 Compensation and Salary Bands)\n[2026 Compensation and Salary Bands > Engineering Salary Bands]\nLevel | Base Min | Base Mid | Base Max | Equity Target\nL3 Junior | $115,000 | $130,000 | $145,000 | 0.02%\nL4 Mid | $145,000 | $165,000 | $185,000 | 0.05%\nL5 Senior | $180,000 | $205,000 | $230,000 | 0.10%\nL6 Staff | $220,000 | $250,000 | $280,000 | 0.20%\n\nQuestion: Who is the CEO's favorite sports team?"
+    }
+  ],
+  "response": {
+    "question": "Who is the CEO's favorite sports team?",
+    "user_role": "executive",
+    "answer": "I don't have enough information to answer that.",
+    "citations": [],
+    "grounded": false,
+    "trace_id": "tr_bee58b"
+  },
+  "latency_ms": {
+    "retrieval_ms": 41.76,
+    "llm_ms": 4023.76,
+    "total_ms": 4065.6
+  }
+}

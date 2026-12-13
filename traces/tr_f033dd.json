@@ -1,0 +1,79 @@
+{
+  "trace_id": "tr_f033dd",
+  "question": "Who must approve software purchases over $25,000?",
+  "user_role": "employee",
+  "access_filter": {
+    "role": "employee",
+    "chroma_where": {
+      "role_employee": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "fin_procurement_limits:0",
+      "doc_id": "fin_procurement_limits",
+      "semantic_score": 0.4839,
+      "bm25_score": 8.5058,
+      "rrf_score": 0.032787
+    },
+    {
+      "chunk_id": "fin_procurement_limits:1",
+      "doc_id": "fin_procurement_limits",
+      "semantic_score": 0.4124,
+      "bm25_score": 2.2797,
+      "rrf_score": 0.031754
+    },
+    {
+      "chunk_id": "eng_api_rate_limits:0",
+      "doc_id": "eng_api_rate_limits",
+      "semantic_score": 0.2717,
+      "bm25_score": 3.061,
+      "rrf_score": 0.030835
+    },
+    {
+      "chunk_id": "hr_remote_work_policy:1",
+      "doc_id": "hr_remote_work_policy",
+      "semantic_score": 0.2992,
+      "bm25_score": 2.1302,
+      "rrf_score": 0.030536
+    },
+    {
+      "chunk_id": "legal_acceptable_use:1",
+      "doc_id": "legal_acceptable_use",
+      "semantic_score": 0.2527,
+      "bm25_score": 2.3205,
+      "rrf_score": 0.030366
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=fin_procurement_limits, chunk_id=fin_procurement_limits:0, title=Software and Vendor Procurement Policy)\n[Software and Vendor Procurement Policy > Approval Thresholds]\nSpend Tier | Required Approver | SLA\nUnder $2,500 | Department Manager | 2 business days\n$2,500 - $25,000 | VP + Finance Controller | 5 business days\nOver $25,000 | CFO + Legal Review | 10 business days\n\n[2] (doc_id=fin_procurement_limits, chunk_id=fin_procurement_limits:1, title=Software and Vendor Procurement Policy)\n[Software and Vendor Procurement Policy > Security Review]\nAny SaaS tool handling customer PII requires an InfoSec vendor assessment before contract signature.\n\n[3] (doc_id=eng_api_rate_limits, chunk_id=eng_api_rate_limits:0, title=Public API Rate Limits and SLA Tiers)\n[Public API Rate Limits and SLA Tiers > Rate Limit Tiers]\nPlan | Requests per Minute | Burst Limit | Uptime SLA\nFree | 60 rpm | 100 | 99.0%\nPro | 600 rpm | 1,000 | 99.9%\nEnterprise | 5,000 rpm | 10,000 | 99.99%\n\n[4] (doc_id=hr_remote_work_policy, chunk_id=hr_remote_work_policy:1, title=Hybrid and Remote Work Policy)\n[Hybrid and Remote Work Policy > Home Office Stipend]\nFull-time employees receive a one-time $1,000 home office equipment stipend. Interns receive a $250\nperipheral stipend.\n\n[5] (doc_id=legal_acceptable_use, chunk_id=legal_acceptable_use:1, title=IT Acceptable Use Policy)\n[IT Acceptable Use Policy > USB Storage]\nUnencrypted USB flash drives are blocked by endpoint protection software on all corporate machines.\n\nQuestion: Who must approve software purchases over $25,000?"
+    }
+  ],
+  "response": {
+    "question": "Who must approve software purchases over $25,000?",
+    "user_role": "employee",
+    "answer": "Software purchases over $25,000 require approval from the CFO and Legal Review.",
+    "citations": [
+      {
+        "ref": 1,
+        "doc_id": "fin_procurement_limits",
+        "title": "Software and Vendor Procurement Policy",
+        "chunk_id": "fin_procurement_limits:0",
+        "excerpt": "[Software and Vendor Procurement Policy > Approval Thresholds]\nSpend Tier | Required Approver | SLA\nUnder $2,500 | Department Manager | 2 business days\n$2,500 - $25,000 | VP + Finance Controller | 5 business days\nOver $2"
+      }
+    ],
+    "grounded": true,
+    "trace_id": "tr_f033dd"
+  },
+  "latency_ms": {
+    "retrieval_ms": 12.84,
+    "llm_ms": 4881.16,
+    "total_ms": 4894.05
+  }
+}

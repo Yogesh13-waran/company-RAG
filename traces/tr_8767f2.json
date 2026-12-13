@@ -1,0 +1,79 @@
+{
+  "trace_id": "tr_8767f2",
+  "question": "What is the response SLA for a SEV-1 production incident?",
+  "user_role": "engineer",
+  "access_filter": {
+    "role": "engineer",
+    "chroma_where": {
+      "role_engineer": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "eng_incident_runbook:0",
+      "doc_id": "eng_incident_runbook",
+      "semantic_score": 0.7194,
+      "bm25_score": 17.0634,
+      "rrf_score": 0.032787
+    },
+    {
+      "chunk_id": "eng_incident_runbook:1",
+      "doc_id": "eng_incident_runbook",
+      "semantic_score": 0.3388,
+      "bm25_score": 8.9794,
+      "rrf_score": 0.032002
+    },
+    {
+      "chunk_id": "eng_api_rate_limits:1",
+      "doc_id": "eng_api_rate_limits",
+      "semantic_score": 0.3043,
+      "bm25_score": 4.5379,
+      "rrf_score": 0.031258
+    },
+    {
+      "chunk_id": "eng_api_rate_limits:0",
+      "doc_id": "eng_api_rate_limits",
+      "semantic_score": 0.3348,
+      "bm25_score": 2.5347,
+      "rrf_score": 0.029514
+    },
+    {
+      "chunk_id": "legal_code_of_conduct:1",
+      "doc_id": "legal_code_of_conduct",
+      "semantic_score": 0.1777,
+      "bm25_score": 3.1307,
+      "rrf_score": 0.029211
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=eng_incident_runbook, chunk_id=eng_incident_runbook:0, title=Production Incident Response Runbook)\n[Production Incident Response Runbook > Severity Definitions]\nSEV-1 means complete customer-facing outage or data loss; response SLA is 15 minutes. SEV-2 means degraded performance affecting >10% of users; response SLA is 30 minutes.\n\n[2] (doc_id=eng_incident_runbook, chunk_id=eng_incident_runbook:1, title=Production Incident Response Runbook)\n[Production Incident Response Runbook > Escalation Path]\nPage the primary on-call engineer via PagerDuty. If unacknowledged after 10 minutes, PagerDuty auto-escalates to the VP of Engineering.\n\n[3] (doc_id=eng_api_rate_limits, chunk_id=eng_api_rate_limits:1, title=Public API Rate Limits and SLA Tiers)\n[Public API Rate Limits and SLA Tiers > Retry Headers]\nWhen a client receives HTTP 429, it must respect the 'Retry-After' header before retrying.\n\n[4] (doc_id=eng_api_rate_limits, chunk_id=eng_api_rate_limits:0, title=Public API Rate Limits and SLA Tiers)\n[Public API Rate Limits and SLA Tiers > Rate Limit Tiers]\nPlan | Requests per Minute | Burst Limit | Uptime SLA\nFree | 60 rpm | 100 | 99.0%\nPro | 600 rpm | 1,000 | 99.9%\nEnterprise | 5,000 rpm | 10,000 | 99.99%\n\n[5] (doc_id=legal_code_of_conduct, chunk_id=legal_code_of_conduct:1, title=Company Code of Conduct and Ethics)\n[Company Code of Conduct and Ethics > Anti-Harassment]\nThe company enforces a zero-tolerance policy for harassment or discrimination. Violations can be reported anonymously via EthicsPoint.\n\nQuestion: What is the response SLA for a SEV-1 production incident?"
+    }
+  ],
+  "response": {
+    "question": "What is the response SLA for a SEV-1 production incident?",
+    "user_role": "engineer",
+    "answer": "The response SLA for a SEV-1 production incident is 15 minutes [1].",
+    "citations": [
+      {
+        "ref": 1,
+        "doc_id": "eng_incident_runbook",
+        "title": "Production Incident Response Runbook",
+        "chunk_id": "eng_incident_runbook:0",
+        "excerpt": "[Production Incident Response Runbook > Severity Definitions]\nSEV-1 means complete customer-facing outage or data loss; response SLA is 15 minutes. SEV-2 means degraded performance affecting >10% of users; response SLA i"
+      }
+    ],
+    "grounded": true,
+    "trace_id": "tr_8767f2"
+  },
+  "latency_ms": {
+    "retrieval_ms": 14.2,
+    "llm_ms": 12656.2,
+    "total_ms": 12670.48
+  }
+}

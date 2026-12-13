@@ -1,0 +1,71 @@
+{
+  "trace_id": "tr_15b7a6",
+  "question": "What is the base salary range for an L5 Senior engineer?",
+  "user_role": "intern",
+  "access_filter": {
+    "role": "intern",
+    "chroma_where": {
+      "role_intern": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "hr_onboarding_guide:2",
+      "doc_id": "hr_onboarding_guide",
+      "semantic_score": 0.1044,
+      "bm25_score": 5.4496,
+      "rrf_score": 0.031545
+    },
+    {
+      "chunk_id": "hr_onboarding_guide:1",
+      "doc_id": "hr_onboarding_guide",
+      "semantic_score": 0.1087,
+      "bm25_score": 2.8383,
+      "rrf_score": 0.031514
+    },
+    {
+      "chunk_id": "hr_remote_work_policy:0",
+      "doc_id": "hr_remote_work_policy",
+      "semantic_score": 0.1781,
+      "bm25_score": 0.2824,
+      "rrf_score": 0.030366
+    },
+    {
+      "chunk_id": "eng_api_rate_limits:1",
+      "doc_id": "eng_api_rate_limits",
+      "semantic_score": 0.0932,
+      "bm25_score": 0.3698,
+      "rrf_score": 0.029631
+    },
+    {
+      "chunk_id": "legal_code_of_conduct:1",
+      "doc_id": "legal_code_of_conduct",
+      "semantic_score": -0.0132,
+      "bm25_score": 1.2507,
+      "rrf_score": 0.029387
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=hr_onboarding_guide, chunk_id=hr_onboarding_guide:2, title=New Hire and Intern Onboarding Guide)\n[New Hire and Intern Onboarding Guide > Buddy Program]\nEvery intern and new employee is paired with an onboarding buddy for their first 30 days.\n\n[2] (doc_id=hr_onboarding_guide, chunk_id=hr_onboarding_guide:1, title=New Hire and Intern Onboarding Guide)\n[New Hire and Intern Onboarding Guide > Office Wi-Fi and Tools]\nConnect to the corporate network 'CorpNet-5G' using your SSO credentials. Guest Wi-Fi 'CorpGuest' is available for visitors and resets every 24 hours.\n\n[3] (doc_id=hr_remote_work_policy, chunk_id=hr_remote_work_policy:0, title=Hybrid and Remote Work Policy)\n[Hybrid and Remote Work Policy > Core Collaboration Hours]\nAll team members, including interns, must be available online between 10:00 AM and 3:00 PM in their team's\nprimary time zone. Hybrid employees work from the office Tuesday through Thursday.\n\n[4] (doc_id=eng_api_rate_limits, chunk_id=eng_api_rate_limits:1, title=Public API Rate Limits and SLA Tiers)\n[Public API Rate Limits and SLA Tiers > Retry Headers]\nWhen a client receives HTTP 429, it must respect the 'Retry-After' header before retrying.\n\n[5] (doc_id=legal_code_of_conduct, chunk_id=legal_code_of_conduct:1, title=Company Code of Conduct and Ethics)\n[Company Code of Conduct and Ethics > Anti-Harassment]\nThe company enforces a zero-tolerance policy for harassment or discrimination. Violations can be reported anonymously via EthicsPoint.\n\nQuestion: What is the base salary range for an L5 Senior engineer?"
+    }
+  ],
+  "response": {
+    "question": "What is the base salary range for an L5 Senior engineer?",
+    "user_role": "intern",
+    "answer": "I don't have enough information to answer that.",
+    "citations": [],
+    "grounded": false,
+    "trace_id": "tr_15b7a6"
+  },
+  "latency_ms": {
+    "retrieval_ms": 21.84,
+    "llm_ms": 1888.95,
+    "total_ms": 1910.84
+  }
+}

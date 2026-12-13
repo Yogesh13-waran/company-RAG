@@ -1,0 +1,79 @@
+{
+  "trace_id": "tr_e82cdc",
+  "question": "How many days of annual PTO do full-time employees receive?",
+  "user_role": "employee",
+  "access_filter": {
+    "role": "employee",
+    "chroma_where": {
+      "role_employee": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "hr_pto_leave_policy:0",
+      "doc_id": "hr_pto_leave_policy",
+      "semantic_score": 0.8,
+      "bm25_score": 12.7053,
+      "rrf_score": 0.032787
+    },
+    {
+      "chunk_id": "hr_pto_leave_policy:1",
+      "doc_id": "hr_pto_leave_policy",
+      "semantic_score": 0.4227,
+      "bm25_score": 4.4377,
+      "rrf_score": 0.032002
+    },
+    {
+      "chunk_id": "hr_remote_work_policy:1",
+      "doc_id": "hr_remote_work_policy",
+      "semantic_score": 0.3498,
+      "bm25_score": 5.4454,
+      "rrf_score": 0.032002
+    },
+    {
+      "chunk_id": "hr_benefits_health:0",
+      "doc_id": "hr_benefits_health",
+      "semantic_score": 0.2899,
+      "bm25_score": 3.7838,
+      "rrf_score": 0.030777
+    },
+    {
+      "chunk_id": "fin_expense_faq:0",
+      "doc_id": "fin_expense_faq",
+      "semantic_score": 0.2985,
+      "bm25_score": 2.3297,
+      "rrf_score": 0.030777
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=hr_pto_leave_policy, chunk_id=hr_pto_leave_policy:0, title=Paid Time Off and Leave Policy)\n[Paid Time Off and Leave Policy > Annual PTO Allowance]\nFull-time employees receive 20 days of paid time off (PTO) per calendar year, accrued monthly. Up to 5 unused PTO days can roll over into the next year.\n\n[2] (doc_id=hr_pto_leave_policy, chunk_id=hr_pto_leave_policy:1, title=Paid Time Off and Leave Policy)\n[Paid Time Off and Leave Policy > Sick and Parental Leave]\nEmployees receive 10 paid sick days per year. Primary and secondary caregivers are eligible for 16 weeks of 100% paid parental leave after 6 months of tenure.\n\n[3] (doc_id=hr_remote_work_policy, chunk_id=hr_remote_work_policy:1, title=Hybrid and Remote Work Policy)\n[Hybrid and Remote Work Policy > Home Office Stipend]\nFull-time employees receive a one-time $1,000 home office equipment stipend. Interns receive a $250\nperipheral stipend.\n\n[4] (doc_id=hr_benefits_health, chunk_id=hr_benefits_health:0, title=Health Insurance and Wellness Benefits)\n[Health Insurance and Wellness Benefits > Medical and Dental Coverage]\nThe company covers 90% of medical, dental, and vision premiums for full-time employees and 75% for dependents.\n\n[5] (doc_id=fin_expense_faq, chunk_id=fin_expense_faq:0, title=Expense Reimbursement FAQ)\n[Expense Reimbursement FAQ > Submission Deadlines]\nAll expense reports must be submitted in Expensify within 30 days of the transaction date. Approved reimbursements are paid out on the 15th and last business day of each month.\n\nQuestion: How many days of annual PTO do full-time employees receive?"
+    }
+  ],
+  "response": {
+    "question": "How many days of annual PTO do full-time employees receive?",
+    "user_role": "employee",
+    "answer": "20 days",
+    "citations": [
+      {
+        "ref": 1,
+        "doc_id": "hr_pto_leave_policy",
+        "title": "Paid Time Off and Leave Policy",
+        "chunk_id": "hr_pto_leave_policy:0",
+        "excerpt": "[Paid Time Off and Leave Policy > Annual PTO Allowance]\nFull-time employees receive 20 days of paid time off (PTO) per calendar year, accrued monthly. Up to 5 unused PTO days can roll over into the next year."
+      }
+    ],
+    "grounded": true,
+    "trace_id": "tr_e82cdc"
+  },
+  "latency_ms": {
+    "retrieval_ms": 13.38,
+    "llm_ms": 2319.54,
+    "total_ms": 2332.98
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "trace_id": "tr_405dc6",
+  "question": "What was total Q3 revenue?",
+  "user_role": "finance",
+  "access_filter": {
+    "role": "finance",
+    "chroma_where": {
+      "role_finance": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "fin_q3_revenue:0",
+      "doc_id": "fin_q3_revenue",
+      "semantic_score": 0.7252,
+      "bm25_score": 10.5206,
+      "rrf_score": 0.032787
+    },
+    {
+      "chunk_id": "fin_q3_revenue:1",
+      "doc_id": "fin_q3_revenue",
+      "semantic_score": 0.6694,
+      "bm25_score": 7.7412,
+      "rrf_score": 0.032258
+    },
+    {
+      "chunk_id": "fin_q2_revenue:0",
+      "doc_id": "fin_q2_revenue",
+      "semantic_score": 0.6661,
+      "bm25_score": 4.7121,
+      "rrf_score": 0.031498
+    },
+    {
+      "chunk_id": "fin_q1_revenue:0",
+      "doc_id": "fin_q1_revenue",
+      "semantic_score": 0.5616,
+      "bm25_score": 7.5979,
+      "rrf_score": 0.031258
+    },
+    {
+      "chunk_id": "eng_cloud_costs:1",
+      "doc_id": "eng_cloud_costs",
+      "semantic_score": 0.4003,
+      "bm25_score": 2.2469,
+      "rrf_score": 0.03009
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=fin_q3_revenue, chunk_id=fin_q3_revenue:0, title=Q3 Financial Results and Revenue Report)\n[Q3 Financial Results and Revenue Report > Q3 Revenue Summary]\nTotal Q3 revenue reached $48.2 million, up 18% year-over-year. Recurring SaaS ARR accounted for $41.0\nmillion of total revenue.\n\n[2] (doc_id=fin_q3_revenue, chunk_id=fin_q3_revenue:1, title=Q3 Financial Results and Revenue Report)\n[Q3 Financial Results and Revenue Report > Gross Margin and EBITDA]\nQ3 gross margin improved to 76.4% due to cloud infrastructure optimizations. Adjusted EBITDA was positive\n$6.1 million.\n\n[3] (doc_id=fin_q2_revenue, chunk_id=fin_q2_revenue:0, title=Q2 Financial Results Report)\n[Q2 Financial Results Report > Q2 Top-Line Performance]\nQ2 total revenue reached $44.8 million, up 16% year-over-year. Enterprise customer count grew from 310 to\n342.\n\n[4] (doc_id=fin_q1_revenue, chunk_id=fin_q1_revenue:0, title=Q1 Financial Results Report)\n[Q1 Financial Results Report > Q1 Top-Line Performance]\nQ1 total revenue was $41.5 million, representing 14% year-over-year growth. Net dollar retention (NDR)\nstood at 112%.\n\n[5] (doc_id=eng_cloud_costs, chunk_id=eng_cloud_costs:1, title=Q3 Cloud Infrastructure Cost Breakdown)\n[Q3 Cloud Infrastructure Cost Breakdown > Optimization Target]\nMigrating batch ML jobs to Spot instances is projected to save $22,000 per month in Q4.\n\nQuestion: What was total Q3 revenue?"
+    }
+  ],
+  "response": {
+    "question": "What was total Q3 revenue?",
+    "user_role": "finance",
+    "answer": "$48.2 million",
+    "citations": [
+      {
+        "ref": 1,
+        "doc_id": "fin_q3_revenue",
+        "title": "Q3 Financial Results and Revenue Report",
+        "chunk_id": "fin_q3_revenue:0",
+        "excerpt": "[Q3 Financial Results and Revenue Report > Q3 Revenue Summary]\nTotal Q3 revenue reached $48.2 million, up 18% year-over-year. Recurring SaaS ARR accounted for $41.0\nmillion of total revenue."
+      }
+    ],
+    "grounded": true,
+    "trace_id": "tr_405dc6"
+  },
+  "latency_ms": {
+    "retrieval_ms": 17.86,
+    "llm_ms": 1562.16,
+    "total_ms": 1580.1
+  }
+}

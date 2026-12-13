@@ -1,0 +1,79 @@
+{
+  "trace_id": "tr_e3ca1e",
+  "question": "What percentage of medical premiums does the company cover for full-time employees?",
+  "user_role": "employee",
+  "access_filter": {
+    "role": "employee",
+    "chroma_where": {
+      "role_employee": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "hr_benefits_health:0",
+      "doc_id": "hr_benefits_health",
+      "semantic_score": 0.7055,
+      "bm25_score": 14.5583,
+      "rrf_score": 0.032787
+    },
+    {
+      "chunk_id": "hr_pto_leave_policy:0",
+      "doc_id": "hr_pto_leave_policy",
+      "semantic_score": 0.3177,
+      "bm25_score": 3.8579,
+      "rrf_score": 0.031258
+    },
+    {
+      "chunk_id": "hr_pto_leave_policy:1",
+      "doc_id": "hr_pto_leave_policy",
+      "semantic_score": 0.3661,
+      "bm25_score": 2.3137,
+      "rrf_score": 0.030798
+    },
+    {
+      "chunk_id": "hr_remote_work_policy:1",
+      "doc_id": "hr_remote_work_policy",
+      "semantic_score": 0.3329,
+      "bm25_score": 2.9015,
+      "rrf_score": 0.030777
+    },
+    {
+      "chunk_id": "legal_code_of_conduct:0",
+      "doc_id": "legal_code_of_conduct",
+      "semantic_score": 0.2826,
+      "bm25_score": 3.6427,
+      "rrf_score": 0.03055
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=hr_benefits_health, chunk_id=hr_benefits_health:0, title=Health Insurance and Wellness Benefits)\n[Health Insurance and Wellness Benefits > Medical and Dental Coverage]\nThe company covers 90% of medical, dental, and vision premiums for full-time employees and 75% for dependents.\n\n[2] (doc_id=hr_pto_leave_policy, chunk_id=hr_pto_leave_policy:0, title=Paid Time Off and Leave Policy)\n[Paid Time Off and Leave Policy > Annual PTO Allowance]\nFull-time employees receive 20 days of paid time off (PTO) per calendar year, accrued monthly. Up to 5 unused PTO days can roll over into the next year.\n\n[3] (doc_id=hr_pto_leave_policy, chunk_id=hr_pto_leave_policy:1, title=Paid Time Off and Leave Policy)\n[Paid Time Off and Leave Policy > Sick and Parental Leave]\nEmployees receive 10 paid sick days per year. Primary and secondary caregivers are eligible for 16 weeks of 100% paid parental leave after 6 months of tenure.\n\n[4] (doc_id=hr_remote_work_policy, chunk_id=hr_remote_work_policy:1, title=Hybrid and Remote Work Policy)\n[Hybrid and Remote Work Policy > Home Office Stipend]\nFull-time employees receive a one-time $1,000 home office equipment stipend. Interns receive a $250\nperipheral stipend.\n\n[5] (doc_id=legal_code_of_conduct, chunk_id=legal_code_of_conduct:0, title=Company Code of Conduct and Ethics)\n[Company Code of Conduct and Ethics > Conflict of Interest]\nEmployees and interns must disclose any outside consulting work or financial interest exceeding 5% in a vendor or competitor to Legal.\n\nQuestion: What percentage of medical premiums does the company cover for full-time employees?"
+    }
+  ],
+  "response": {
+    "question": "What percentage of medical premiums does the company cover for full-time employees?",
+    "user_role": "employee",
+    "answer": "90%",
+    "citations": [
+      {
+        "ref": 1,
+        "doc_id": "hr_benefits_health",
+        "title": "Health Insurance and Wellness Benefits",
+        "chunk_id": "hr_benefits_health:0",
+        "excerpt": "[Health Insurance and Wellness Benefits > Medical and Dental Coverage]\nThe company covers 90% of medical, dental, and vision premiums for full-time employees and 75% for dependents."
+      }
+    ],
+    "grounded": true,
+    "trace_id": "tr_e3ca1e"
+  },
+  "latency_ms": {
+    "retrieval_ms": 41.41,
+    "llm_ms": 2790.46,
+    "total_ms": 2831.97
+  }
+}

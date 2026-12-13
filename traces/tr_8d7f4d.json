@@ -1,0 +1,86 @@
+{
+  "trace_id": "tr_8d7f4d",
+  "question": "What is the daily meal limit for domestic travel?",
+  "user_role": "employee",
+  "access_filter": {
+    "role": "employee",
+    "chroma_where": {
+      "role_employee": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "hr_travel_policy:0",
+      "doc_id": "hr_travel_policy",
+      "semantic_score": 0.6047,
+      "bm25_score": 9.0271,
+      "rrf_score": 0.032522
+    },
+    {
+      "chunk_id": "hr_travel_policy:1",
+      "doc_id": "hr_travel_policy",
+      "semantic_score": 0.5821,
+      "bm25_score": 9.533,
+      "rrf_score": 0.032522
+    },
+    {
+      "chunk_id": "hr_travel_policy:2",
+      "doc_id": "hr_travel_policy",
+      "semantic_score": 0.4313,
+      "bm25_score": 4.9783,
+      "rrf_score": 0.031746
+    },
+    {
+      "chunk_id": "eng_api_rate_limits:0",
+      "doc_id": "eng_api_rate_limits",
+      "semantic_score": 0.2371,
+      "bm25_score": 3.0534,
+      "rrf_score": 0.03101
+    },
+    {
+      "chunk_id": "hr_onboarding_guide:1",
+      "doc_id": "hr_onboarding_guide",
+      "semantic_score": 0.0823,
+      "bm25_score": 3.1477,
+      "rrf_score": 0.029139
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=hr_travel_policy, chunk_id=hr_travel_policy:0, title=Travel and Expense Policy)\n[Travel and Expense Policy > Meals > Domestic]\nEmployees can claim up to $75 per day for domestic meals while travelling for business. Itemized receipts are required for any single meal exceeding $25.\n\n[2] (doc_id=hr_travel_policy, chunk_id=hr_travel_policy:1, title=Travel and Expense Policy)\n[Travel and Expense Policy > Meals > Per Diem Table]\n| Region | Breakfast | Lunch | Dinner | Daily Limit |\n| --- | --- | --- | --- | --- |\n| Domestic (US) | $15 | $25 | $35 | $75 |\n| International | $20 | $35 | $55 | $110 |\n\n[3] (doc_id=hr_travel_policy, chunk_id=hr_travel_policy:2, title=Travel and Expense Policy)\n[Travel and Expense Policy > Flights and Lodging]\nEconomy class is mandatory for flights under 6 hours. Premium economy is permitted for international flights over 6 hours with director approval. Hotel rates are capped at $250 per night in tier-1 cities.\n\n[4] (doc_id=eng_api_rate_limits, chunk_id=eng_api_rate_limits:0, title=Public API Rate Limits and SLA Tiers)\n[Public API Rate Limits and SLA Tiers > Rate Limit Tiers]\nPlan | Requests per Minute | Burst Limit | Uptime SLA\nFree | 60 rpm | 100 | 99.0%\nPro | 600 rpm | 1,000 | 99.9%\nEnterprise | 5,000 rpm | 10,000 | 99.99%\n\n[5] (doc_id=hr_onboarding_guide, chunk_id=hr_onboarding_guide:1, title=New Hire and Intern Onboarding Guide)\n[New Hire and Intern Onboarding Guide > Office Wi-Fi and Tools]\nConnect to the corporate network 'CorpNet-5G' using your SSO credentials. Guest Wi-Fi 'CorpGuest' is available for visitors and resets every 24 hours.\n\nQuestion: What is the daily meal limit for domestic travel?"
+    }
+  ],
+  "response": {
+    "question": "What is the daily meal limit for domestic travel?",
+    "user_role": "employee",
+    "answer": "The daily meal limit for domestic travel is $75 per day.",
+    "citations": [
+      {
+        "ref": 1,
+        "doc_id": "hr_travel_policy",
+        "title": "Travel and Expense Policy",
+        "chunk_id": "hr_travel_policy:0",
+        "excerpt": "[Travel and Expense Policy > Meals > Domestic]\nEmployees can claim up to $75 per day for domestic meals while travelling for business. Itemized receipts are required for any single meal exceeding $25."
+      },
+      {
+        "ref": 2,
+        "doc_id": "hr_travel_policy",
+        "title": "Travel and Expense Policy",
+        "chunk_id": "hr_travel_policy:1",
+        "excerpt": "[Travel and Expense Policy > Meals > Per Diem Table]\n| Region | Breakfast | Lunch | Dinner | Daily Limit |\n| --- | --- | --- | --- | --- |\n| Domestic (US) | $15 | $25 | $35 | $75 |\n| International | $20 | $35 | $55 | $11"
+      }
+    ],
+    "grounded": true,
+    "trace_id": "tr_8d7f4d"
+  },
+  "latency_ms": {
+    "retrieval_ms": 12.59,
+    "llm_ms": 4367.72,
+    "total_ms": 4380.37
+  }
+}

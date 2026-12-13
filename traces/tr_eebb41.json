@@ -1,0 +1,71 @@
+{
+  "trace_id": "tr_eebb41",
+  "question": "Which Kubernetes version are we upgrading to in 2027?",
+  "user_role": "engineer",
+  "access_filter": {
+    "role": "engineer",
+    "chroma_where": {
+      "role_engineer": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "eng_cloud_costs:0",
+      "doc_id": "eng_cloud_costs",
+      "semantic_score": 0.4309,
+      "bm25_score": 3.0793,
+      "rrf_score": 0.032787
+    },
+    {
+      "chunk_id": "eng_cloud_costs:1",
+      "doc_id": "eng_cloud_costs",
+      "semantic_score": 0.2717,
+      "bm25_score": 2.553,
+      "rrf_score": 0.032002
+    },
+    {
+      "chunk_id": "eng_security_architecture:0",
+      "doc_id": "eng_security_architecture",
+      "semantic_score": 0.2785,
+      "bm25_score": 1.3386,
+      "rrf_score": 0.029643
+    },
+    {
+      "chunk_id": "eng_db_migration:0",
+      "doc_id": "eng_db_migration",
+      "semantic_score": 0.1575,
+      "bm25_score": 2.0222,
+      "rrf_score": 0.028571
+    },
+    {
+      "chunk_id": "hr_performance_rubric:0",
+      "doc_id": "hr_performance_rubric",
+      "semantic_score": 0.1338,
+      "bm25_score": 1.2976,
+      "rrf_score": 0.027032
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=eng_cloud_costs, chunk_id=eng_cloud_costs:0, title=Q3 Cloud Infrastructure Cost Breakdown)\n[Q3 Cloud Infrastructure Cost Breakdown > Monthly Spend by Service]\nService | Monthly Cost | Share\nEKS Kubernetes Compute | $142,000 | 52%\nRDS PostgreSQL | $68,000 | 25%\nS3 and CloudFront | $35,000 | 13%\nObservability (Datadog) | $27,000 | 10%\n\n[2] (doc_id=eng_cloud_costs, chunk_id=eng_cloud_costs:1, title=Q3 Cloud Infrastructure Cost Breakdown)\n[Q3 Cloud Infrastructure Cost Breakdown > Optimization Target]\nMigrating batch ML jobs to Spot instances is projected to save $22,000 per month in Q4.\n\n[3] (doc_id=eng_security_architecture, chunk_id=eng_security_architecture:0, title=Secrets Management and Encryption Architecture)\n[Secrets Management and Encryption Architecture > Encryption Standards]\nAll customer data at rest is encrypted with AES-256-GCM using AWS KMS customer-managed keys. Data in transit enforces TLS 1.3.\n\n[4] (doc_id=eng_db_migration, chunk_id=eng_db_migration:0, title=Zero-Downtime Database Migration Guide)\n[Zero-Downtime Database Migration Guide > Expand and Contract Pattern]\nNever drop or rename a column in a single deployment. First add the new column, dual-write in application code, backfill historical rows, and drop the old column in a subsequent release.\n\n[5] (doc_id=hr_performance_rubric, chunk_id=hr_performance_rubric:0, title=Annual Performance Review Rubric)\n[Annual Performance Review Rubric > Review Cycles]\nFormal performance reviews occur twice a year in June and December. Ratings follow a 4-point scale: Below Expectations, Meets Expectations, Exceeds Expectations, and Outstanding.\n\nQuestion: Which Kubernetes version are we upgrading to in 2027?"
+    }
+  ],
+  "response": {
+    "question": "Which Kubernetes version are we upgrading to in 2027?",
+    "user_role": "engineer",
+    "answer": "I don't have enough information to answer that.",
+    "citations": [],
+    "grounded": false,
+    "trace_id": "tr_eebb41"
+  },
+  "latency_ms": {
+    "retrieval_ms": 39.86,
+    "llm_ms": 2414.26,
+    "total_ms": 2454.24
+  }
+}

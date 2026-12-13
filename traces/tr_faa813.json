@@ -1,0 +1,79 @@
+{
+  "trace_id": "tr_faa813",
+  "question": "How often do production database credentials rotate?",
+  "user_role": "engineer",
+  "access_filter": {
+    "role": "engineer",
+    "chroma_where": {
+      "role_engineer": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "eng_security_architecture:1",
+      "doc_id": "eng_security_architecture",
+      "semantic_score": 0.6871,
+      "bm25_score": 11.7225,
+      "rrf_score": 0.032787
+    },
+    {
+      "chunk_id": "eng_db_migration:1",
+      "doc_id": "eng_db_migration",
+      "semantic_score": 0.2519,
+      "bm25_score": 4.9406,
+      "rrf_score": 0.031754
+    },
+    {
+      "chunk_id": "eng_incident_runbook:1",
+      "doc_id": "eng_incident_runbook",
+      "semantic_score": 0.2158,
+      "bm25_score": 1.896,
+      "rrf_score": 0.029877
+    },
+    {
+      "chunk_id": "legal_soc2_checklist:1",
+      "doc_id": "legal_soc2_checklist",
+      "semantic_score": 0.2123,
+      "bm25_score": 1.8063,
+      "rrf_score": 0.029211
+    },
+    {
+      "chunk_id": "legal_soc2_checklist:0",
+      "doc_id": "legal_soc2_checklist",
+      "semantic_score": 0.2015,
+      "bm25_score": 1.8352,
+      "rrf_score": 0.02885
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=eng_security_architecture, chunk_id=eng_security_architecture:1, title=Secrets Management and Encryption Architecture)\n[Secrets Management and Encryption Architecture > Secret Rotation]\nProduction database credentials and API signing keys rotate automatically every 30 days via HashiCorp Vault.\n\n[2] (doc_id=eng_db_migration, chunk_id=eng_db_migration:1, title=Zero-Downtime Database Migration Guide)\n[Zero-Downtime Database Migration Guide > Lock Timeout Guard]\nEvery Alembic migration must set 'SET lock_timeout = 2000ms' to prevent blocking production queries.\n\n[3] (doc_id=eng_incident_runbook, chunk_id=eng_incident_runbook:1, title=Production Incident Response Runbook)\n[Production Incident Response Runbook > Escalation Path]\nPage the primary on-call engineer via PagerDuty. If unacknowledged after 10 minutes, PagerDuty auto-escalates to the VP of Engineering.\n\n[4] (doc_id=legal_soc2_checklist, chunk_id=legal_soc2_checklist:1, title=SOC 2 Type II Compliance Controls)\n[SOC 2 Type II Compliance Controls > Background Checks]\nCriminal and employment background checks are mandatory prior to Day 1 for all full-time hires and\ncontractors with production access.\n\n[5] (doc_id=legal_soc2_checklist, chunk_id=legal_soc2_checklist:0, title=SOC 2 Type II Compliance Controls)\n[SOC 2 Type II Compliance Controls > Access Reviews]\nQuarterly user access reviews for AWS, GitHub, and production databases must be completed and signed off\nby system owners.\n\nQuestion: How often do production database credentials rotate?"
+    }
+  ],
+  "response": {
+    "question": "How often do production database credentials rotate?",
+    "user_role": "engineer",
+    "answer": "Production database credentials rotate automatically every 30 days via HashiCorp Vault.",
+    "citations": [
+      {
+        "ref": 1,
+        "doc_id": "eng_security_architecture",
+        "title": "Secrets Management and Encryption Architecture",
+        "chunk_id": "eng_security_architecture:1",
+        "excerpt": "[Secrets Management and Encryption Architecture > Secret Rotation]\nProduction database credentials and API signing keys rotate automatically every 30 days via HashiCorp Vault."
+      }
+    ],
+    "grounded": true,
+    "trace_id": "tr_faa813"
+  },
+  "latency_ms": {
+    "retrieval_ms": 13.02,
+    "llm_ms": 1782.09,
+    "total_ms": 1795.16
+  }
+}

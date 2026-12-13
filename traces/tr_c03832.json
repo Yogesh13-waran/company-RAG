@@ -1,0 +1,71 @@
+{
+  "trace_id": "tr_c03832",
+  "question": "What are the executive severance terms if terminated without cause?",
+  "user_role": "employee",
+  "access_filter": {
+    "role": "employee",
+    "chroma_where": {
+      "role_employee": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "fin_expense_faq:0",
+      "doc_id": "fin_expense_faq",
+      "semantic_score": 0.1826,
+      "bm25_score": 1.7796,
+      "rrf_score": 0.031545
+    },
+    {
+      "chunk_id": "hr_pto_leave_policy:1",
+      "doc_id": "hr_pto_leave_policy",
+      "semantic_score": 0.2517,
+      "bm25_score": 0.789,
+      "rrf_score": 0.031099
+    },
+    {
+      "chunk_id": "eng_git_workflow:0",
+      "doc_id": "eng_git_workflow",
+      "semantic_score": 0.1944,
+      "bm25_score": 0.9443,
+      "rrf_score": 0.030769
+    },
+    {
+      "chunk_id": "legal_nda_guide:0",
+      "doc_id": "legal_nda_guide",
+      "semantic_score": 0.2334,
+      "bm25_score": 0.7469,
+      "rrf_score": 0.030018
+    },
+    {
+      "chunk_id": "fin_expense_faq:1",
+      "doc_id": "fin_expense_faq",
+      "semantic_score": 0.1229,
+      "bm25_score": 1.0668,
+      "rrf_score": 0.029462
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=fin_expense_faq, chunk_id=fin_expense_faq:0, title=Expense Reimbursement FAQ)\n[Expense Reimbursement FAQ > Submission Deadlines]\nAll expense reports must be submitted in Expensify within 30 days of the transaction date. Approved reimbursements are paid out on the 15th and last business day of each month.\n\n[2] (doc_id=hr_pto_leave_policy, chunk_id=hr_pto_leave_policy:1, title=Paid Time Off and Leave Policy)\n[Paid Time Off and Leave Policy > Sick and Parental Leave]\nEmployees receive 10 paid sick days per year. Primary and secondary caregivers are eligible for 16 weeks of 100% paid parental leave after 6 months of tenure.\n\n[3] (doc_id=eng_git_workflow, chunk_id=eng_git_workflow:0, title=Git Branching and Pull Request Workflow)\n[Git Branching and Pull Request Workflow > Branch Naming]\nUse feature/<ticket>-short-desc or fix/<ticket>-short-desc. Direct commits to main are blocked by branch protection.\n\n[4] (doc_id=legal_nda_guide, chunk_id=legal_nda_guide:0, title=Mutual NDA and Confidentiality Guidelines)\n[Mutual NDA and Confidentiality Guidelines > Standard NDA Term]\nOur standard Mutual NDA carries a 3-year confidentiality obligation from the date of disclosure, with trade secrets protected indefinitely.\n\n[5] (doc_id=fin_expense_faq, chunk_id=fin_expense_faq:1, title=Expense Reimbursement FAQ)\n[Expense Reimbursement FAQ > Non-Reimbursable Items]\nAlcohol-only tabs, traffic fines, personal entertainment, and first-class flight upgrades are not reimbursable.\n\nQuestion: What are the executive severance terms if terminated without cause?"
+    }
+  ],
+  "response": {
+    "question": "What are the executive severance terms if terminated without cause?",
+    "user_role": "employee",
+    "answer": "I don't have enough information to answer that.",
+    "citations": [],
+    "grounded": false,
+    "trace_id": "tr_c03832"
+  },
+  "latency_ms": {
+    "retrieval_ms": 17.53,
+    "llm_ms": 5000.91,
+    "total_ms": 5018.51
+  }
+}

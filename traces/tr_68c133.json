@@ -1,0 +1,71 @@
+{
+  "trace_id": "tr_68c133",
+  "question": "What was Q3 revenue?",
+  "user_role": "intern",
+  "access_filter": {
+    "role": "intern",
+    "chroma_where": {
+      "role_intern": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "fin_expense_faq:1",
+      "doc_id": "fin_expense_faq",
+      "semantic_score": 0.1913,
+      "bm25_score": 0.0,
+      "rrf_score": 0.016393
+    },
+    {
+      "chunk_id": "eng_api_rate_limits:0",
+      "doc_id": "eng_api_rate_limits",
+      "semantic_score": 0.1808,
+      "bm25_score": 0.0,
+      "rrf_score": 0.016129
+    },
+    {
+      "chunk_id": "legal_code_of_conduct:0",
+      "doc_id": "legal_code_of_conduct",
+      "semantic_score": 0.1582,
+      "bm25_score": 0.0,
+      "rrf_score": 0.015873
+    },
+    {
+      "chunk_id": "fin_expense_faq:0",
+      "doc_id": "fin_expense_faq",
+      "semantic_score": 0.1203,
+      "bm25_score": 0.0,
+      "rrf_score": 0.015625
+    },
+    {
+      "chunk_id": "eng_local_dev_setup:1",
+      "doc_id": "eng_local_dev_setup",
+      "semantic_score": 0.0988,
+      "bm25_score": 0.0,
+      "rrf_score": 0.015385
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=fin_expense_faq, chunk_id=fin_expense_faq:1, title=Expense Reimbursement FAQ)\n[Expense Reimbursement FAQ > Non-Reimbursable Items]\nAlcohol-only tabs, traffic fines, personal entertainment, and first-class flight upgrades are not reimbursable.\n\n[2] (doc_id=eng_api_rate_limits, chunk_id=eng_api_rate_limits:0, title=Public API Rate Limits and SLA Tiers)\n[Public API Rate Limits and SLA Tiers > Rate Limit Tiers]\nPlan | Requests per Minute | Burst Limit | Uptime SLA\nFree | 60 rpm | 100 | 99.0%\nPro | 600 rpm | 1,000 | 99.9%\nEnterprise | 5,000 rpm | 10,000 | 99.99%\n\n[3] (doc_id=legal_code_of_conduct, chunk_id=legal_code_of_conduct:0, title=Company Code of Conduct and Ethics)\n[Company Code of Conduct and Ethics > Conflict of Interest]\nEmployees and interns must disclose any outside consulting work or financial interest exceeding 5% in a vendor or competitor to Legal.\n\n[4] (doc_id=fin_expense_faq, chunk_id=fin_expense_faq:0, title=Expense Reimbursement FAQ)\n[Expense Reimbursement FAQ > Submission Deadlines]\nAll expense reports must be submitted in Expensify within 30 days of the transaction date. Approved reimbursements are paid out on the 15th and last business day of each month.\n\n[5] (doc_id=eng_local_dev_setup, chunk_id=eng_local_dev_setup:1, title=Local Development Environment Setup)\n[Local Development Environment Setup > Running Tests]\nExecute 'pytest -q' for unit tests. Integration tests require Docker containers running via 'docker compose up -d'.\n\nQuestion: What was Q3 revenue?"
+    }
+  ],
+  "response": {
+    "question": "What was Q3 revenue?",
+    "user_role": "intern",
+    "answer": "I don't have enough information to answer that.",
+    "citations": [],
+    "grounded": false,
+    "trace_id": "tr_68c133"
+  },
+  "latency_ms": {
+    "retrieval_ms": 16.62,
+    "llm_ms": 4859.3,
+    "total_ms": 4876.01
+  }
+}

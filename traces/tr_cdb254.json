@@ -1,0 +1,79 @@
+{
+  "trace_id": "tr_cdb254",
+  "question": "Within how many days must expense reports be submitted in Expensify?",
+  "user_role": "intern",
+  "access_filter": {
+    "role": "intern",
+    "chroma_where": {
+      "role_intern": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "fin_expense_faq:0",
+      "doc_id": "fin_expense_faq",
+      "semantic_score": 0.8535,
+      "bm25_score": 14.4703,
+      "rrf_score": 0.032787
+    },
+    {
+      "chunk_id": "hr_onboarding_guide:0",
+      "doc_id": "hr_onboarding_guide",
+      "semantic_score": 0.2238,
+      "bm25_score": 3.1214,
+      "rrf_score": 0.031754
+    },
+    {
+      "chunk_id": "legal_code_of_conduct:0",
+      "doc_id": "legal_code_of_conduct",
+      "semantic_score": 0.255,
+      "bm25_score": 1.6375,
+      "rrf_score": 0.031514
+    },
+    {
+      "chunk_id": "fin_expense_faq:1",
+      "doc_id": "fin_expense_faq",
+      "semantic_score": 0.2256,
+      "bm25_score": 2.194,
+      "rrf_score": 0.031498
+    },
+    {
+      "chunk_id": "hr_remote_work_policy:0",
+      "doc_id": "hr_remote_work_policy",
+      "semantic_score": 0.1219,
+      "bm25_score": 2.3231,
+      "rrf_score": 0.030579
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=fin_expense_faq, chunk_id=fin_expense_faq:0, title=Expense Reimbursement FAQ)\n[Expense Reimbursement FAQ > Submission Deadlines]\nAll expense reports must be submitted in Expensify within 30 days of the transaction date. Approved reimbursements are paid out on the 15th and last business day of each month.\n\n[2] (doc_id=hr_onboarding_guide, chunk_id=hr_onboarding_guide:0, title=New Hire and Intern Onboarding Guide)\n[New Hire and Intern Onboarding Guide > First Week Checklist]\nAll new hires and interns must complete security training within 5 business days of their start date. Laptop setup and badge activation happen at the front desk on Day 1 at 9:00 AM.\n\n[3] (doc_id=legal_code_of_conduct, chunk_id=legal_code_of_conduct:0, title=Company Code of Conduct and Ethics)\n[Company Code of Conduct and Ethics > Conflict of Interest]\nEmployees and interns must disclose any outside consulting work or financial interest exceeding 5% in a vendor or competitor to Legal.\n\n[4] (doc_id=fin_expense_faq, chunk_id=fin_expense_faq:1, title=Expense Reimbursement FAQ)\n[Expense Reimbursement FAQ > Non-Reimbursable Items]\nAlcohol-only tabs, traffic fines, personal entertainment, and first-class flight upgrades are not reimbursable.\n\n[5] (doc_id=hr_remote_work_policy, chunk_id=hr_remote_work_policy:0, title=Hybrid and Remote Work Policy)\n[Hybrid and Remote Work Policy > Core Collaboration Hours]\nAll team members, including interns, must be available online between 10:00 AM and 3:00 PM in their team's\nprimary time zone. Hybrid employees work from the office Tuesday through Thursday.\n\nQuestion: Within how many days must expense reports be submitted in Expensify?"
+    }
+  ],
+  "response": {
+    "question": "Within how many days must expense reports be submitted in Expensify?",
+    "user_role": "intern",
+    "answer": "Expense reports must be submitted in Expensify within 30 days of the transaction date.",
+    "citations": [
+      {
+        "ref": 1,
+        "doc_id": "fin_expense_faq",
+        "title": "Expense Reimbursement FAQ",
+        "chunk_id": "fin_expense_faq:0",
+        "excerpt": "[Expense Reimbursement FAQ > Submission Deadlines]\nAll expense reports must be submitted in Expensify within 30 days of the transaction date. Approved reimbursements are paid out on the 15th and last business day of each"
+      }
+    ],
+    "grounded": true,
+    "trace_id": "tr_cdb254"
+  },
+  "latency_ms": {
+    "retrieval_ms": 13.49,
+    "llm_ms": 1825.35,
+    "total_ms": 1838.89
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "trace_id": "tr_2c3fbf",
+  "question": "What is the IPO readiness timeline in the Q3 Board summary?",
+  "user_role": "finance",
+  "access_filter": {
+    "role": "finance",
+    "chroma_where": {
+      "role_finance": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "fin_q3_revenue:1",
+      "doc_id": "fin_q3_revenue",
+      "semantic_score": 0.3544,
+      "bm25_score": 2.9667,
+      "rrf_score": 0.031319
+    },
+    {
+      "chunk_id": "fin_q3_revenue:0",
+      "doc_id": "fin_q3_revenue",
+      "semantic_score": 0.267,
+      "bm25_score": 5.7463,
+      "rrf_score": 0.031054
+    },
+    {
+      "chunk_id": "legal_dpa_template:1",
+      "doc_id": "legal_dpa_template",
+      "semantic_score": 0.2469,
+      "bm25_score": 6.0076,
+      "rrf_score": 0.030886
+    },
+    {
+      "chunk_id": "legal_dpa_template:0",
+      "doc_id": "legal_dpa_template",
+      "semantic_score": 0.3535,
+      "bm25_score": 2.5029,
+      "rrf_score": 0.030415
+    },
+    {
+      "chunk_id": "eng_cloud_costs:1",
+      "doc_id": "eng_cloud_costs",
+      "semantic_score": 0.2388,
+      "bm25_score": 5.6881,
+      "rrf_score": 0.029958
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=fin_q3_revenue, chunk_id=fin_q3_revenue:1, title=Q3 Financial Results and Revenue Report)\n[Q3 Financial Results and Revenue Report > Gross Margin and EBITDA]\nQ3 gross margin improved to 76.4% due to cloud infrastructure optimizations. Adjusted EBITDA was positive\n$6.1 million.\n\n[2] (doc_id=fin_q3_revenue, chunk_id=fin_q3_revenue:0, title=Q3 Financial Results and Revenue Report)\n[Q3 Financial Results and Revenue Report > Q3 Revenue Summary]\nTotal Q3 revenue reached $48.2 million, up 18% year-over-year. Recurring SaaS ARR accounted for $41.0\nmillion of total revenue.\n\n[3] (doc_id=legal_dpa_template, chunk_id=legal_dpa_template:1, title=Enterprise Customer DPA Summary)\n[Enterprise Customer DPA Summary > Breach Notification]\nIn the event of a confirmed personal data breach, Legal will notify affected enterprise customers within 48 hours.\n\n[4] (doc_id=legal_dpa_template, chunk_id=legal_dpa_template:0, title=Enterprise Customer DPA Summary)\n[Enterprise Customer DPA Summary > Subprocessors]\nWe maintain an up-to-date subprocessor list (AWS, Snowflake, Stripe) and provide customers 30 days advance notice before adding new subprocessors.\n\n[5] (doc_id=eng_cloud_costs, chunk_id=eng_cloud_costs:1, title=Q3 Cloud Infrastructure Cost Breakdown)\n[Q3 Cloud Infrastructure Cost Breakdown > Optimization Target]\nMigrating batch ML jobs to Spot instances is projected to save $22,000 per month in Q4.\n\nQuestion: What is the IPO readiness timeline in the Q3 Board summary?"
+    }
+  ],
+  "response": {
+    "question": "What is the IPO readiness timeline in the Q3 Board summary?",
+    "user_role": "finance",
+    "answer": "I don't have enough information to answer that.",
+    "citations": [],
+    "grounded": false,
+    "trace_id": "tr_2c3fbf"
+  },
+  "latency_ms": {
+    "retrieval_ms": 13.54,
+    "llm_ms": 2529.02,
+    "total_ms": 2542.6
+  }
+}

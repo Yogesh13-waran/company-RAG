@@ -1,0 +1,79 @@
+{
+  "trace_id": "tr_70eee2",
+  "question": "What Wi-Fi network should new hires connect to?",
+  "user_role": "intern",
+  "access_filter": {
+    "role": "intern",
+    "chroma_where": {
+      "role_intern": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "hr_onboarding_guide:1",
+      "doc_id": "hr_onboarding_guide",
+      "semantic_score": 0.5389,
+      "bm25_score": 10.2694,
+      "rrf_score": 0.032787
+    },
+    {
+      "chunk_id": "hr_onboarding_guide:0",
+      "doc_id": "hr_onboarding_guide",
+      "semantic_score": 0.2985,
+      "bm25_score": 3.713,
+      "rrf_score": 0.032002
+    },
+    {
+      "chunk_id": "hr_onboarding_guide:2",
+      "doc_id": "hr_onboarding_guide",
+      "semantic_score": 0.303,
+      "bm25_score": 2.1447,
+      "rrf_score": 0.032002
+    },
+    {
+      "chunk_id": "legal_code_of_conduct:0",
+      "doc_id": "legal_code_of_conduct",
+      "semantic_score": 0.0916,
+      "bm25_score": 1.0778,
+      "rrf_score": 0.030077
+    },
+    {
+      "chunk_id": "eng_local_dev_setup:0",
+      "doc_id": "eng_local_dev_setup",
+      "semantic_score": 0.0011,
+      "bm25_score": 1.0946,
+      "rrf_score": 0.028898
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=hr_onboarding_guide, chunk_id=hr_onboarding_guide:1, title=New Hire and Intern Onboarding Guide)\n[New Hire and Intern Onboarding Guide > Office Wi-Fi and Tools]\nConnect to the corporate network 'CorpNet-5G' using your SSO credentials. Guest Wi-Fi 'CorpGuest' is available for visitors and resets every 24 hours.\n\n[2] (doc_id=hr_onboarding_guide, chunk_id=hr_onboarding_guide:0, title=New Hire and Intern Onboarding Guide)\n[New Hire and Intern Onboarding Guide > First Week Checklist]\nAll new hires and interns must complete security training within 5 business days of their start date. Laptop setup and badge activation happen at the front desk on Day 1 at 9:00 AM.\n\n[3] (doc_id=hr_onboarding_guide, chunk_id=hr_onboarding_guide:2, title=New Hire and Intern Onboarding Guide)\n[New Hire and Intern Onboarding Guide > Buddy Program]\nEvery intern and new employee is paired with an onboarding buddy for their first 30 days.\n\n[4] (doc_id=legal_code_of_conduct, chunk_id=legal_code_of_conduct:0, title=Company Code of Conduct and Ethics)\n[Company Code of Conduct and Ethics > Conflict of Interest]\nEmployees and interns must disclose any outside consulting work or financial interest exceeding 5% in a vendor or competitor to Legal.\n\n[5] (doc_id=eng_local_dev_setup, chunk_id=eng_local_dev_setup:0, title=Local Development Environment Setup)\n[Local Development Environment Setup > Prerequisites]\nInstall Python 3.12+, Docker Desktop, and Node.js 20 LTS. Run 'make bootstrap' in the monorepo root to seed local Postgres and Redis.\n\nQuestion: What Wi-Fi network should new hires connect to?"
+    }
+  ],
+  "response": {
+    "question": "What Wi-Fi network should new hires connect to?",
+    "user_role": "intern",
+    "answer": "New hires should connect to the corporate network 'CorpNet-5G'.",
+    "citations": [
+      {
+        "ref": 1,
+        "doc_id": "hr_onboarding_guide",
+        "title": "New Hire and Intern Onboarding Guide",
+        "chunk_id": "hr_onboarding_guide:1",
+        "excerpt": "[New Hire and Intern Onboarding Guide > Office Wi-Fi and Tools]\nConnect to the corporate network 'CorpNet-5G' using your SSO credentials. Guest Wi-Fi 'CorpGuest' is available for visitors and resets every 24 hours."
+      }
+    ],
+    "grounded": true,
+    "trace_id": "tr_70eee2"
+  },
+  "latency_ms": {
+    "retrieval_ms": 12.82,
+    "llm_ms": 2879.51,
+    "total_ms": 2892.4
+  }
+}

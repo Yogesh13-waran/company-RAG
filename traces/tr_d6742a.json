@@ -1,0 +1,79 @@
+{
+  "trace_id": "tr_d6742a",
+  "question": "How many approving reviews are required before merging a pull request?",
+  "user_role": "intern",
+  "access_filter": {
+    "role": "intern",
+    "chroma_where": {
+      "role_intern": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "eng_git_workflow:1",
+      "doc_id": "eng_git_workflow",
+      "semantic_score": 0.7274,
+      "bm25_score": 15.2163,
+      "rrf_score": 0.032787
+    },
+    {
+      "chunk_id": "eng_git_workflow:0",
+      "doc_id": "eng_git_workflow",
+      "semantic_score": 0.2397,
+      "bm25_score": 5.0448,
+      "rrf_score": 0.032258
+    },
+    {
+      "chunk_id": "eng_api_rate_limits:1",
+      "doc_id": "eng_api_rate_limits",
+      "semantic_score": 0.2021,
+      "bm25_score": 2.9078,
+      "rrf_score": 0.031258
+    },
+    {
+      "chunk_id": "fin_expense_faq:0",
+      "doc_id": "fin_expense_faq",
+      "semantic_score": 0.2094,
+      "bm25_score": 1.001,
+      "rrf_score": 0.03055
+    },
+    {
+      "chunk_id": "hr_remote_work_policy:1",
+      "doc_id": "hr_remote_work_policy",
+      "semantic_score": 0.11,
+      "bm25_score": 1.2243,
+      "rrf_score": 0.029644
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=eng_git_workflow, chunk_id=eng_git_workflow:1, title=Git Branching and Pull Request Workflow)\n[Git Branching and Pull Request Workflow > Code Review Rules]\nEvery pull request requires at least 2 approving reviews from code owners and a green CI build before merging.\n\n[2] (doc_id=eng_git_workflow, chunk_id=eng_git_workflow:0, title=Git Branching and Pull Request Workflow)\n[Git Branching and Pull Request Workflow > Branch Naming]\nUse feature/<ticket>-short-desc or fix/<ticket>-short-desc. Direct commits to main are blocked by branch protection.\n\n[3] (doc_id=eng_api_rate_limits, chunk_id=eng_api_rate_limits:1, title=Public API Rate Limits and SLA Tiers)\n[Public API Rate Limits and SLA Tiers > Retry Headers]\nWhen a client receives HTTP 429, it must respect the 'Retry-After' header before retrying.\n\n[4] (doc_id=fin_expense_faq, chunk_id=fin_expense_faq:0, title=Expense Reimbursement FAQ)\n[Expense Reimbursement FAQ > Submission Deadlines]\nAll expense reports must be submitted in Expensify within 30 days of the transaction date. Approved reimbursements are paid out on the 15th and last business day of each month.\n\n[5] (doc_id=hr_remote_work_policy, chunk_id=hr_remote_work_policy:1, title=Hybrid and Remote Work Policy)\n[Hybrid and Remote Work Policy > Home Office Stipend]\nFull-time employees receive a one-time $1,000 home office equipment stipend. Interns receive a $250\nperipheral stipend.\n\nQuestion: How many approving reviews are required before merging a pull request?"
+    }
+  ],
+  "response": {
+    "question": "How many approving reviews are required before merging a pull request?",
+    "user_role": "intern",
+    "answer": "At least 2 approving reviews from code owners are required before merging a pull request.",
+    "citations": [
+      {
+        "ref": 1,
+        "doc_id": "eng_git_workflow",
+        "title": "Git Branching and Pull Request Workflow",
+        "chunk_id": "eng_git_workflow:1",
+        "excerpt": "[Git Branching and Pull Request Workflow > Code Review Rules]\nEvery pull request requires at least 2 approving reviews from code owners and a green CI build before merging."
+      }
+    ],
+    "grounded": true,
+    "trace_id": "tr_d6742a"
+  },
+  "latency_ms": {
+    "retrieval_ms": 13.42,
+    "llm_ms": 8196.93,
+    "total_ms": 8210.4
+  }
+}

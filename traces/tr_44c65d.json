@@ -1,0 +1,71 @@
+{
+  "trace_id": "tr_44c65d",
+  "question": "What is the street address of our Tokyo office?",
+  "user_role": "executive",
+  "access_filter": {
+    "role": "executive",
+    "chroma_where": {
+      "role_executive": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "hr_onboarding_guide:1",
+      "doc_id": "hr_onboarding_guide",
+      "semantic_score": 0.1721,
+      "bm25_score": 5.317,
+      "rrf_score": 0.032266
+    },
+    {
+      "chunk_id": "hr_remote_work_policy:0",
+      "doc_id": "hr_remote_work_policy",
+      "semantic_score": 0.1251,
+      "bm25_score": 3.2823,
+      "rrf_score": 0.03009
+    },
+    {
+      "chunk_id": "hr_remote_work_policy:1",
+      "doc_id": "hr_remote_work_policy",
+      "semantic_score": 0.1147,
+      "bm25_score": 4.3058,
+      "rrf_score": 0.029958
+    },
+    {
+      "chunk_id": "fin_q2_revenue:1",
+      "doc_id": "fin_q2_revenue",
+      "semantic_score": 0.1545,
+      "bm25_score": 2.1535,
+      "rrf_score": 0.029514
+    },
+    {
+      "chunk_id": "eng_incident_runbook:1",
+      "doc_id": "eng_incident_runbook",
+      "semantic_score": 0.1265,
+      "bm25_score": 2.5633,
+      "rrf_score": 0.029418
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=hr_onboarding_guide, chunk_id=hr_onboarding_guide:1, title=New Hire and Intern Onboarding Guide)\n[New Hire and Intern Onboarding Guide > Office Wi-Fi and Tools]\nConnect to the corporate network 'CorpNet-5G' using your SSO credentials. Guest Wi-Fi 'CorpGuest' is available for visitors and resets every 24 hours.\n\n[2] (doc_id=hr_remote_work_policy, chunk_id=hr_remote_work_policy:0, title=Hybrid and Remote Work Policy)\n[Hybrid and Remote Work Policy > Core Collaboration Hours]\nAll team members, including interns, must be available online between 10:00 AM and 3:00 PM in their team's\nprimary time zone. Hybrid employees work from the office Tuesday through Thursday.\n\n[3] (doc_id=hr_remote_work_policy, chunk_id=hr_remote_work_policy:1, title=Hybrid and Remote Work Policy)\n[Hybrid and Remote Work Policy > Home Office Stipend]\nFull-time employees receive a one-time $1,000 home office equipment stipend. Interns receive a $250\nperipheral stipend.\n\n[4] (doc_id=fin_q2_revenue, chunk_id=fin_q2_revenue:1, title=Q2 Financial Results Report)\n[Q2 Financial Results Report > Cash Position]\nCash and cash equivalents at the end of Q2 stood at $92.4 million with zero long-term debt.\n\n[5] (doc_id=eng_incident_runbook, chunk_id=eng_incident_runbook:1, title=Production Incident Response Runbook)\n[Production Incident Response Runbook > Escalation Path]\nPage the primary on-call engineer via PagerDuty. If unacknowledged after 10 minutes, PagerDuty auto-escalates to the VP of Engineering.\n\nQuestion: What is the street address of our Tokyo office?"
+    }
+  ],
+  "response": {
+    "question": "What is the street address of our Tokyo office?",
+    "user_role": "executive",
+    "answer": "I don't have enough information to answer that.",
+    "citations": [],
+    "grounded": false,
+    "trace_id": "tr_44c65d"
+  },
+  "latency_ms": {
+    "retrieval_ms": 34.56,
+    "llm_ms": 2839.02,
+    "total_ms": 2873.68
+  }
+}

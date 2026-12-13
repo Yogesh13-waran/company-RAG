@@ -1,0 +1,10 @@
+chromadb
+sentence-transformers
+rank-bm25
+openai
+pymupdf
+python-docx
+fpdf2
+python-dotenv
+pytest
+jupyter

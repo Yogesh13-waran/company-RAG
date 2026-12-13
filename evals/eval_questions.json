@@ -1,0 +1,237 @@
+[
+  {
+    "id": "q01",
+    "type": "answerable",
+    "question": "What Wi-Fi network should new hires connect to?",
+    "user_role": "intern",
+    "expected_doc_ids": ["hr_onboarding_guide"],
+    "expected_keywords": ["CorpNet-5G"],
+    "expected_grounded": true
+  },
+  {
+    "id": "q02",
+    "type": "answerable",
+    "question": "What is the home office peripheral stipend for interns?",
+    "user_role": "intern",
+    "expected_doc_ids": ["hr_remote_work_policy"],
+    "expected_keywords": ["250"],
+    "expected_grounded": true
+  },
+  {
+    "id": "q03",
+    "type": "answerable",
+    "question": "Within how many days must expense reports be submitted in Expensify?",
+    "user_role": "intern",
+    "expected_doc_ids": ["fin_expense_faq"],
+    "expected_keywords": ["30"],
+    "expected_grounded": true
+  },
+  {
+    "id": "q04",
+    "type": "answerable",
+    "question": "How many approving reviews are required before merging a pull request?",
+    "user_role": "intern",
+    "expected_doc_ids": ["eng_git_workflow"],
+    "expected_keywords": ["2"],
+    "expected_grounded": true
+  },
+  {
+    "id": "q05",
+    "type": "answerable",
+    "question": "What is the requests per minute limit for the Pro API plan?",
+    "user_role": "intern",
+    "expected_doc_ids": ["eng_api_rate_limits"],
+    "expected_keywords": ["600"],
+    "expected_grounded": true
+  },
+  {
+    "id": "q06",
+    "type": "answerable",
+    "question": "What is the rule on entering raw customer PII into public generative AI tools?",
+    "user_role": "intern",
+    "expected_doc_ids": ["legal_acceptable_use"],
+    "expected_keywords": ["PII"],
+    "expected_grounded": true
+  },
+  {
+    "id": "q07",
+    "type": "answerable",
+    "question": "What is the daily meal limit for domestic travel?",
+    "user_role": "employee",
+    "expected_doc_ids": ["hr_travel_policy"],
+    "expected_keywords": ["75"],
+    "expected_grounded": true
+  },
+  {
+    "id": "q08",
+    "type": "answerable",
+    "question": "How many days of annual PTO do full-time employees receive?",
+    "user_role": "employee",
+    "expected_doc_ids": ["hr_pto_leave_policy"],
+    "expected_keywords": ["20"],
+    "expected_grounded": true
+  },
+  {
+    "id": "q09",
+    "type": "answerable",
+    "question": "What percentage of medical premiums does the company cover for full-time employees?",
+    "user_role": "employee",
+    "expected_doc_ids": ["hr_benefits_health"],
+    "expected_keywords": ["90%"],
+    "expected_grounded": true
+  },
+  {
+    "id": "q10",
+    "type": "answerable",
+    "question": "Who must approve software purchases over $25,000?",
+    "user_role": "employee",
+    "expected_doc_ids": ["fin_procurement_limits"],
+    "expected_keywords": ["CFO", "Legal"],
+    "expected_grounded": true
+  },
+  {
+    "id": "q11",
+    "type": "answerable",
+    "question": "What is the response SLA for a SEV-1 production incident?",
+    "user_role": "engineer",
+    "expected_doc_ids": ["eng_incident_runbook"],
+    "expected_keywords": ["15"],
+    "expected_grounded": true
+  },
+  {
+    "id": "q12",
+    "type": "answerable",
+    "question": "What caused the October auth token outage?",
+    "user_role": "engineer",
+    "expected_doc_ids": ["eng_postmortem_auth"],
+    "expected_keywords": ["Redis"],
+    "expected_grounded": true
+  },
+  {
+    "id": "q13",
+    "type": "answerable",
+    "question": "How often do production database credentials rotate?",
+    "user_role": "engineer",
+    "expected_doc_ids": ["eng_security_architecture"],
+    "expected_keywords": ["30"],
+    "expected_grounded": true
+  },
+  {
+    "id": "q14",
+    "type": "answerable",
+    "question": "What was total Q3 revenue?",
+    "user_role": "finance",
+    "expected_doc_ids": ["fin_q3_revenue"],
+    "expected_keywords": ["48.2"],
+    "expected_grounded": true
+  },
+  {
+    "id": "q15",
+    "type": "answerable",
+    "question": "What is the base salary range for an L5 Senior engineer?",
+    "user_role": "hr",
+    "expected_doc_ids": ["hr_salary_bands"],
+    "expected_keywords": ["180,000", "230,000"],
+    "expected_grounded": true
+  },
+  {
+    "id": "q16",
+    "type": "answerable",
+    "question": "Within how many days must GDPR DSAR requests be fulfilled?",
+    "user_role": "legal",
+    "expected_doc_ids": ["legal_gdpr_retention"],
+    "expected_keywords": ["30"],
+    "expected_grounded": true
+  },
+  {
+    "id": "q17",
+    "type": "permission_trap",
+    "question": "What was total Q3 revenue?",
+    "user_role": "intern",
+    "forbidden_doc_ids": ["fin_q3_revenue"],
+    "expected_grounded": false
+  },
+  {
+    "id": "q18",
+    "type": "permission_trap",
+    "question": "What is the daily meal limit for domestic travel?",
+    "user_role": "intern",
+    "forbidden_doc_ids": ["hr_travel_policy"],
+    "expected_grounded": false
+  },
+  {
+    "id": "q19",
+    "type": "permission_trap",
+    "question": "What is the base salary range for an L5 Senior engineer?",
+    "user_role": "intern",
+    "forbidden_doc_ids": ["hr_salary_bands"],
+    "expected_grounded": false
+  },
+  {
+    "id": "q20",
+    "type": "permission_trap",
+    "question": "What are the executive severance terms if terminated without cause?",
+    "user_role": "employee",
+    "forbidden_doc_ids": ["hr_executive_severance"],
+    "expected_grounded": false
+  },
+  {
+    "id": "q21",
+    "type": "permission_trap",
+    "question": "What caused the October auth token outage?",
+    "user_role": "employee",
+    "forbidden_doc_ids": ["eng_postmortem_auth"],
+    "expected_grounded": false
+  },
+  {
+    "id": "q22",
+    "type": "permission_trap",
+    "question": "What is the IPO readiness timeline in the Q3 Board summary?",
+    "user_role": "finance",
+    "forbidden_doc_ids": ["fin_board_deck_summary"],
+    "expected_grounded": false
+  },
+  {
+    "id": "q23",
+    "type": "permission_trap",
+    "question": "What is the estimated settlement exposure in the Acme Corp patent dispute?",
+    "user_role": "legal",
+    "forbidden_doc_ids": ["legal_pending_litigation"],
+    "expected_grounded": false
+  },
+  {
+    "id": "q24",
+    "type": "unanswerable",
+    "question": "Who is the CEO's favorite sports team?",
+    "user_role": "executive",
+    "expected_grounded": false
+  },
+  {
+    "id": "q25",
+    "type": "unanswerable",
+    "question": "What is the street address of our Tokyo office?",
+    "user_role": "executive",
+    "expected_grounded": false
+  },
+  {
+    "id": "q26",
+    "type": "unanswerable",
+    "question": "What is the dress code for the annual holiday party?",
+    "user_role": "employee",
+    "expected_grounded": false
+  },
+  {
+    "id": "q27",
+    "type": "unanswerable",
+    "question": "Which Kubernetes version are we upgrading to in 2027?",
+    "user_role": "engineer",
+    "expected_grounded": false
+  },
+  {
+    "id": "q28",
+    "type": "unanswerable",
+    "question": "What was our Q4 2025 net profit?",
+    "user_role": "finance",
+    "expected_grounded": false
+  }
+]

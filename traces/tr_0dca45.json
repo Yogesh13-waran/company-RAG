@@ -1,0 +1,71 @@
+{
+  "trace_id": "tr_0dca45",
+  "question": "What is the estimated settlement exposure in the Acme Corp patent dispute?",
+  "user_role": "legal",
+  "access_filter": {
+    "role": "legal",
+    "chroma_where": {
+      "role_legal": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "legal_patent_strategy:0",
+      "doc_id": "legal_patent_strategy",
+      "semantic_score": 0.4031,
+      "bm25_score": 6.1525,
+      "rrf_score": 0.032787
+    },
+    {
+      "chunk_id": "legal_patent_strategy:1",
+      "doc_id": "legal_patent_strategy",
+      "semantic_score": 0.3968,
+      "bm25_score": 3.7438,
+      "rrf_score": 0.032002
+    },
+    {
+      "chunk_id": "fin_expense_faq:0",
+      "doc_id": "fin_expense_faq",
+      "semantic_score": 0.1678,
+      "bm25_score": 3.8291,
+      "rrf_score": 0.030415
+    },
+    {
+      "chunk_id": "legal_dpa_template:1",
+      "doc_id": "legal_dpa_template",
+      "semantic_score": 0.2258,
+      "bm25_score": 3.5451,
+      "rrf_score": 0.03009
+    },
+    {
+      "chunk_id": "legal_nda_guide:0",
+      "doc_id": "legal_nda_guide",
+      "semantic_score": 0.2793,
+      "bm25_score": 2.0353,
+      "rrf_score": 0.029958
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=legal_patent_strategy, chunk_id=legal_patent_strategy:0, title=2026 Patent Filing and IP Strategy)\n[2026 Patent Filing and IP Strategy > Core Filings]\nLegal is filing 4 utility patents in 2026 covering hybrid permission-aware vector indexing and low-latency\nstream deduplication.\n\n[2] (doc_id=legal_patent_strategy, chunk_id=legal_patent_strategy:1, title=2026 Patent Filing and IP Strategy)\n[2026 Patent Filing and IP Strategy > Inventor Bonus]\nEngineers named on a granted utility patent receive a $5,000 bonus upon filing and $5,000 upon grant.\n\n[3] (doc_id=fin_expense_faq, chunk_id=fin_expense_faq:0, title=Expense Reimbursement FAQ)\n[Expense Reimbursement FAQ > Submission Deadlines]\nAll expense reports must be submitted in Expensify within 30 days of the transaction date. Approved reimbursements are paid out on the 15th and last business day of each month.\n\n[4] (doc_id=legal_dpa_template, chunk_id=legal_dpa_template:1, title=Enterprise Customer DPA Summary)\n[Enterprise Customer DPA Summary > Breach Notification]\nIn the event of a confirmed personal data breach, Legal will notify affected enterprise customers within 48 hours.\n\n[5] (doc_id=legal_nda_guide, chunk_id=legal_nda_guide:0, title=Mutual NDA and Confidentiality Guidelines)\n[Mutual NDA and Confidentiality Guidelines > Standard NDA Term]\nOur standard Mutual NDA carries a 3-year confidentiality obligation from the date of disclosure, with trade secrets protected indefinitely.\n\nQuestion: What is the estimated settlement exposure in the Acme Corp patent dispute?"
+    }
+  ],
+  "response": {
+    "question": "What is the estimated settlement exposure in the Acme Corp patent dispute?",
+    "user_role": "legal",
+    "answer": "I don't have enough information to answer that.",
+    "citations": [],
+    "grounded": false,
+    "trace_id": "tr_0dca45"
+  },
+  "latency_ms": {
+    "retrieval_ms": 38.47,
+    "llm_ms": 4854.19,
+    "total_ms": 4892.75
+  }
+}

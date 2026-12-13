@@ -1,0 +1,79 @@
+{
+  "trace_id": "tr_ef4bc8",
+  "question": "What caused the October auth token outage?",
+  "user_role": "engineer",
+  "access_filter": {
+    "role": "engineer",
+    "chroma_where": {
+      "role_engineer": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "eng_postmortem_auth:0",
+      "doc_id": "eng_postmortem_auth",
+      "semantic_score": 0.6338,
+      "bm25_score": 12.3566,
+      "rrf_score": 0.032787
+    },
+    {
+      "chunk_id": "eng_postmortem_auth:1",
+      "doc_id": "eng_postmortem_auth",
+      "semantic_score": 0.5113,
+      "bm25_score": 11.5045,
+      "rrf_score": 0.032258
+    },
+    {
+      "chunk_id": "eng_api_rate_limits:1",
+      "doc_id": "eng_api_rate_limits",
+      "semantic_score": 0.2372,
+      "bm25_score": 1.0533,
+      "rrf_score": 0.03055
+    },
+    {
+      "chunk_id": "eng_incident_runbook:0",
+      "doc_id": "eng_incident_runbook",
+      "semantic_score": 0.1426,
+      "bm25_score": 2.3621,
+      "rrf_score": 0.029762
+    },
+    {
+      "chunk_id": "eng_incident_runbook:1",
+      "doc_id": "eng_incident_runbook",
+      "semantic_score": 0.1301,
+      "bm25_score": 1.428,
+      "rrf_score": 0.029324
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=eng_postmortem_auth, chunk_id=eng_postmortem_auth:0, title=Postmortem: October Auth Token Outage)\n[Postmortem: October Auth Token Outage > Incident Summary]\nOn October 14, a misconfigured Redis eviction policy dropped active JWT refresh tokens for 42 minutes,\nimpacting 18% of EU users.\n\n[2] (doc_id=eng_postmortem_auth, chunk_id=eng_postmortem_auth:1, title=Postmortem: October Auth Token Outage)\n[Postmortem: October Auth Token Outage > Action Items]\nMoved session tokens to a dedicated Redis cluster with 'noeviction' policy and added synthetic login probes\nevery 60 seconds.\n\n[3] (doc_id=eng_api_rate_limits, chunk_id=eng_api_rate_limits:1, title=Public API Rate Limits and SLA Tiers)\n[Public API Rate Limits and SLA Tiers > Retry Headers]\nWhen a client receives HTTP 429, it must respect the 'Retry-After' header before retrying.\n\n[4] (doc_id=eng_incident_runbook, chunk_id=eng_incident_runbook:0, title=Production Incident Response Runbook)\n[Production Incident Response Runbook > Severity Definitions]\nSEV-1 means complete customer-facing outage or data loss; response SLA is 15 minutes. SEV-2 means degraded performance affecting >10% of users; response SLA is 30 minutes.\n\n[5] (doc_id=eng_incident_runbook, chunk_id=eng_incident_runbook:1, title=Production Incident Response Runbook)\n[Production Incident Response Runbook > Escalation Path]\nPage the primary on-call engineer via PagerDuty. If unacknowledged after 10 minutes, PagerDuty auto-escalates to the VP of Engineering.\n\nQuestion: What caused the October auth token outage?"
+    }
+  ],
+  "response": {
+    "question": "What caused the October auth token outage?",
+    "user_role": "engineer",
+    "answer": "A misconfigured Redis eviction policy dropped active JWT refresh tokens for 42 minutes, impacting 18% of EU users.",
+    "citations": [
+      {
+        "ref": 1,
+        "doc_id": "eng_postmortem_auth",
+        "title": "Postmortem: October Auth Token Outage",
+        "chunk_id": "eng_postmortem_auth:0",
+        "excerpt": "[Postmortem: October Auth Token Outage > Incident Summary]\nOn October 14, a misconfigured Redis eviction policy dropped active JWT refresh tokens for 42 minutes,\nimpacting 18% of EU users."
+      }
+    ],
+    "grounded": true,
+    "trace_id": "tr_ef4bc8"
+  },
+  "latency_ms": {
+    "retrieval_ms": 13.3,
+    "llm_ms": 2197.26,
+    "total_ms": 2210.6
+  }
+}

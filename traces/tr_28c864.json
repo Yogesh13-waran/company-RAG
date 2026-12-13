@@ -1,0 +1,79 @@
+{
+  "trace_id": "tr_28c864",
+  "question": "Within how many days must GDPR DSAR requests be fulfilled?",
+  "user_role": "legal",
+  "access_filter": {
+    "role": "legal",
+    "chroma_where": {
+      "role_legal": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "legal_gdpr_retention:1",
+      "doc_id": "legal_gdpr_retention",
+      "semantic_score": 0.8299,
+      "bm25_score": 21.6228,
+      "rrf_score": 0.032787
+    },
+    {
+      "chunk_id": "legal_gdpr_retention:0",
+      "doc_id": "legal_gdpr_retention",
+      "semantic_score": 0.3976,
+      "bm25_score": 3.3622,
+      "rrf_score": 0.032002
+    },
+    {
+      "chunk_id": "fin_expense_faq:0",
+      "doc_id": "fin_expense_faq",
+      "semantic_score": 0.3329,
+      "bm25_score": 4.8754,
+      "rrf_score": 0.031514
+    },
+    {
+      "chunk_id": "legal_dpa_template:1",
+      "doc_id": "legal_dpa_template",
+      "semantic_score": 0.3784,
+      "bm25_score": 2.0721,
+      "rrf_score": 0.030579
+    },
+    {
+      "chunk_id": "hr_onboarding_guide:0",
+      "doc_id": "hr_onboarding_guide",
+      "semantic_score": 0.264,
+      "bm25_score": 3.3119,
+      "rrf_score": 0.03055
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=legal_gdpr_retention, chunk_id=legal_gdpr_retention:1, title=GDPR Data Retention and Deletion Policy)\n[GDPR Data Retention and Deletion Policy > DSAR SLA]\nData Subject Access Requests (DSAR) and right-to-erasure requests must be fulfilled within 30 calendar days.\n\n[2] (doc_id=legal_gdpr_retention, chunk_id=legal_gdpr_retention:0, title=GDPR Data Retention and Deletion Policy)\n[GDPR Data Retention and Deletion Policy > Retention Schedule]\n| Data Category | Retention Period | Deletion Method |\n| --- | --- | --- |\n| Customer Account Data | Active + 30 days post-churn | Hard delete + KMS shred |\n| Application Audit Logs | 365 days | Automated S3 lifecycle |\n| Candidate Resumes | 24 months | ATS purge |\n\n[3] (doc_id=fin_expense_faq, chunk_id=fin_expense_faq:0, title=Expense Reimbursement FAQ)\n[Expense Reimbursement FAQ > Submission Deadlines]\nAll expense reports must be submitted in Expensify within 30 days of the transaction date. Approved reimbursements are paid out on the 15th and last business day of each month.\n\n[4] (doc_id=legal_dpa_template, chunk_id=legal_dpa_template:1, title=Enterprise Customer DPA Summary)\n[Enterprise Customer DPA Summary > Breach Notification]\nIn the event of a confirmed personal data breach, Legal will notify affected enterprise customers within 48 hours.\n\n[5] (doc_id=hr_onboarding_guide, chunk_id=hr_onboarding_guide:0, title=New Hire and Intern Onboarding Guide)\n[New Hire and Intern Onboarding Guide > First Week Checklist]\nAll new hires and interns must complete security training within 5 business days of their start date. Laptop setup and badge activation happen at the front desk on Day 1 at 9:00 AM.\n\nQuestion: Within how many days must GDPR DSAR requests be fulfilled?"
+    }
+  ],
+  "response": {
+    "question": "Within how many days must GDPR DSAR requests be fulfilled?",
+    "user_role": "legal",
+    "answer": "30 calendar days",
+    "citations": [
+      {
+        "ref": 1,
+        "doc_id": "legal_gdpr_retention",
+        "title": "GDPR Data Retention and Deletion Policy",
+        "chunk_id": "legal_gdpr_retention:1",
+        "excerpt": "[GDPR Data Retention and Deletion Policy > DSAR SLA]\nData Subject Access Requests (DSAR) and right-to-erasure requests must be fulfilled within 30 calendar days."
+      }
+    ],
+    "grounded": true,
+    "trace_id": "tr_28c864"
+  },
+  "latency_ms": {
+    "retrieval_ms": 15.75,
+    "llm_ms": 1602.43,
+    "total_ms": 1618.24
+  }
+}

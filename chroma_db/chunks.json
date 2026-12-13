@@ -1,0 +1,987 @@
+[
+  {
+    "chunk_id": "hr_onboarding_guide:0",
+    "doc_id": "hr_onboarding_guide",
+    "title": "New Hire and Intern Onboarding Guide",
+    "department": "hr",
+    "doc_type": "md",
+    "heading_path": "New Hire and Intern Onboarding Guide > First Week Checklist",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[New Hire and Intern Onboarding Guide > First Week Checklist]\nAll new hires and interns must complete security training within 5 business days of their start date. Laptop setup and badge activation happen at the front desk on Day 1 at 9:00 AM."
+  },
+  {
+    "chunk_id": "hr_onboarding_guide:1",
+    "doc_id": "hr_onboarding_guide",
+    "title": "New Hire and Intern Onboarding Guide",
+    "department": "hr",
+    "doc_type": "md",
+    "heading_path": "New Hire and Intern Onboarding Guide > Office Wi-Fi and Tools",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[New Hire and Intern Onboarding Guide > Office Wi-Fi and Tools]\nConnect to the corporate network 'CorpNet-5G' using your SSO credentials. Guest Wi-Fi 'CorpGuest' is available for visitors and resets every 24 hours."
+  },
+  {
+    "chunk_id": "hr_onboarding_guide:2",
+    "doc_id": "hr_onboarding_guide",
+    "title": "New Hire and Intern Onboarding Guide",
+    "department": "hr",
+    "doc_type": "md",
+    "heading_path": "New Hire and Intern Onboarding Guide > Buddy Program",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[New Hire and Intern Onboarding Guide > Buddy Program]\nEvery intern and new employee is paired with an onboarding buddy for their first 30 days."
+  },
+  {
+    "chunk_id": "hr_travel_policy:0",
+    "doc_id": "hr_travel_policy",
+    "title": "Travel and Expense Policy",
+    "department": "hr",
+    "doc_type": "md",
+    "heading_path": "Travel and Expense Policy > Meals > Domestic",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Travel and Expense Policy > Meals > Domestic]\nEmployees can claim up to $75 per day for domestic meals while travelling for business. Itemized receipts are required for any single meal exceeding $25."
+  },
+  {
+    "chunk_id": "hr_travel_policy:1",
+    "doc_id": "hr_travel_policy",
+    "title": "Travel and Expense Policy",
+    "department": "hr",
+    "doc_type": "md",
+    "heading_path": "Travel and Expense Policy > Meals > Per Diem Table",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Travel and Expense Policy > Meals > Per Diem Table]\n| Region | Breakfast | Lunch | Dinner | Daily Limit |\n| --- | --- | --- | --- | --- |\n| Domestic (US) | $15 | $25 | $35 | $75 |\n| International | $20 | $35 | $55 | $110 |"
+  },
+  {
+    "chunk_id": "hr_travel_policy:2",
+    "doc_id": "hr_travel_policy",
+    "title": "Travel and Expense Policy",
+    "department": "hr",
+    "doc_type": "md",
+    "heading_path": "Travel and Expense Policy > Flights and Lodging",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Travel and Expense Policy > Flights and Lodging]\nEconomy class is mandatory for flights under 6 hours. Premium economy is permitted for international flights over 6 hours with director approval. Hotel rates are capped at $250 per night in tier-1 cities."
+  },
+  {
+    "chunk_id": "hr_pto_leave_policy:0",
+    "doc_id": "hr_pto_leave_policy",
+    "title": "Paid Time Off and Leave Policy",
+    "department": "hr",
+    "doc_type": "docx",
+    "heading_path": "Paid Time Off and Leave Policy > Annual PTO Allowance",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Paid Time Off and Leave Policy > Annual PTO Allowance]\nFull-time employees receive 20 days of paid time off (PTO) per calendar year, accrued monthly. Up to 5 unused PTO days can roll over into the next year."
+  },
+  {
+    "chunk_id": "hr_pto_leave_policy:1",
+    "doc_id": "hr_pto_leave_policy",
+    "title": "Paid Time Off and Leave Policy",
+    "department": "hr",
+    "doc_type": "docx",
+    "heading_path": "Paid Time Off and Leave Policy > Sick and Parental Leave",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Paid Time Off and Leave Policy > Sick and Parental Leave]\nEmployees receive 10 paid sick days per year. Primary and secondary caregivers are eligible for 16 weeks of 100% paid parental leave after 6 months of tenure."
+  },
+  {
+    "chunk_id": "hr_remote_work_policy:0",
+    "doc_id": "hr_remote_work_policy",
+    "title": "Hybrid and Remote Work Policy",
+    "department": "hr",
+    "doc_type": "pdf",
+    "heading_path": "Hybrid and Remote Work Policy > Core Collaboration Hours",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Hybrid and Remote Work Policy > Core Collaboration Hours]\nAll team members, including interns, must be available online between 10:00 AM and 3:00 PM in their team's\nprimary time zone. Hybrid employees work from the office Tuesday through Thursday."
+  },
+  {
+    "chunk_id": "hr_remote_work_policy:1",
+    "doc_id": "hr_remote_work_policy",
+    "title": "Hybrid and Remote Work Policy",
+    "department": "hr",
+    "doc_type": "pdf",
+    "heading_path": "Hybrid and Remote Work Policy > Home Office Stipend",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Hybrid and Remote Work Policy > Home Office Stipend]\nFull-time employees receive a one-time $1,000 home office equipment stipend. Interns receive a $250\nperipheral stipend."
+  },
+  {
+    "chunk_id": "hr_benefits_health:0",
+    "doc_id": "hr_benefits_health",
+    "title": "Health Insurance and Wellness Benefits",
+    "department": "hr",
+    "doc_type": "md",
+    "heading_path": "Health Insurance and Wellness Benefits > Medical and Dental Coverage",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Health Insurance and Wellness Benefits > Medical and Dental Coverage]\nThe company covers 90% of medical, dental, and vision premiums for full-time employees and 75% for dependents."
+  },
+  {
+    "chunk_id": "hr_benefits_health:1",
+    "doc_id": "hr_benefits_health",
+    "title": "Health Insurance and Wellness Benefits",
+    "department": "hr",
+    "doc_type": "md",
+    "heading_path": "Health Insurance and Wellness Benefits > Wellness Reimbursement",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Health Insurance and Wellness Benefits > Wellness Reimbursement]\nEmployees can expense up to $100 per month for gym memberships, fitness classes, or mental health apps."
+  },
+  {
+    "chunk_id": "hr_performance_rubric:0",
+    "doc_id": "hr_performance_rubric",
+    "title": "Annual Performance Review Rubric",
+    "department": "hr",
+    "doc_type": "docx",
+    "heading_path": "Annual Performance Review Rubric > Review Cycles",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Annual Performance Review Rubric > Review Cycles]\nFormal performance reviews occur twice a year in June and December. Ratings follow a 4-point scale: Below Expectations, Meets Expectations, Exceeds Expectations, and Outstanding."
+  },
+  {
+    "chunk_id": "hr_performance_rubric:1",
+    "doc_id": "hr_performance_rubric",
+    "title": "Annual Performance Review Rubric",
+    "department": "hr",
+    "doc_type": "docx",
+    "heading_path": "Annual Performance Review Rubric > Promotion Criteria",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Annual Performance Review Rubric > Promotion Criteria]\nEmployees must achieve two consecutive 'Exceeds Expectations' ratings or one 'Outstanding' rating to be nominated for promotion."
+  },
+  {
+    "chunk_id": "hr_salary_bands:0",
+    "doc_id": "hr_salary_bands",
+    "title": "2026 Compensation and Salary Bands",
+    "department": "hr",
+    "doc_type": "pdf",
+    "heading_path": "2026 Compensation and Salary Bands > Engineering Salary Bands",
+    "allowed_roles": [
+      "hr",
+      "executive"
+    ],
+    "text": "[2026 Compensation and Salary Bands > Engineering Salary Bands]\nLevel | Base Min | Base Mid | Base Max | Equity Target\nL3 Junior | $115,000 | $130,000 | $145,000 | 0.02%\nL4 Mid | $145,000 | $165,000 | $185,000 | 0.05%\nL5 Senior | $180,000 | $205,000 | $230,000 | 0.10%\nL6 Staff | $220,000 | $250,000 | $280,000 | 0.20%"
+  },
+  {
+    "chunk_id": "hr_salary_bands:1",
+    "doc_id": "hr_salary_bands",
+    "title": "2026 Compensation and Salary Bands",
+    "department": "hr",
+    "doc_type": "pdf",
+    "heading_path": "2026 Compensation and Salary Bands > Bonus Structure",
+    "allowed_roles": [
+      "hr",
+      "executive"
+    ],
+    "text": "[2026 Compensation and Salary Bands > Bonus Structure]\nAnnual target bonus is 10% for L3-L4 and 15% for L5-L6, tied 70% to company ARR goals and 30% to\nindividual performance."
+  },
+  {
+    "chunk_id": "hr_executive_severance:0",
+    "doc_id": "hr_executive_severance",
+    "title": "Executive Severance and Retention Policy",
+    "department": "hr",
+    "doc_type": "docx",
+    "heading_path": "Executive Severance and Retention Policy > Severance Terms",
+    "allowed_roles": [
+      "executive"
+    ],
+    "text": "[Executive Severance and Retention Policy > Severance Terms]\nVP-level and C-suite executives terminated without cause receive 9 months of base salary continuation and 12 months of COBRA coverage."
+  },
+  {
+    "chunk_id": "hr_executive_severance:1",
+    "doc_id": "hr_executive_severance",
+    "title": "Executive Severance and Retention Policy",
+    "department": "hr",
+    "doc_type": "docx",
+    "heading_path": "Executive Severance and Retention Policy > Change in Control",
+    "allowed_roles": [
+      "executive"
+    ],
+    "text": "[Executive Severance and Retention Policy > Change in Control]\nIn the event of an acquisition, unvested executive equity accelerates by 50% on a double-trigger basis."
+  },
+  {
+    "chunk_id": "fin_expense_faq:0",
+    "doc_id": "fin_expense_faq",
+    "title": "Expense Reimbursement FAQ",
+    "department": "finance",
+    "doc_type": "md",
+    "heading_path": "Expense Reimbursement FAQ > Submission Deadlines",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Expense Reimbursement FAQ > Submission Deadlines]\nAll expense reports must be submitted in Expensify within 30 days of the transaction date. Approved reimbursements are paid out on the 15th and last business day of each month."
+  },
+  {
+    "chunk_id": "fin_expense_faq:1",
+    "doc_id": "fin_expense_faq",
+    "title": "Expense Reimbursement FAQ",
+    "department": "finance",
+    "doc_type": "md",
+    "heading_path": "Expense Reimbursement FAQ > Non-Reimbursable Items",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Expense Reimbursement FAQ > Non-Reimbursable Items]\nAlcohol-only tabs, traffic fines, personal entertainment, and first-class flight upgrades are not reimbursable."
+  },
+  {
+    "chunk_id": "fin_procurement_limits:0",
+    "doc_id": "fin_procurement_limits",
+    "title": "Software and Vendor Procurement Policy",
+    "department": "finance",
+    "doc_type": "docx",
+    "heading_path": "Software and Vendor Procurement Policy > Approval Thresholds",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Software and Vendor Procurement Policy > Approval Thresholds]\nSpend Tier | Required Approver | SLA\nUnder $2,500 | Department Manager | 2 business days\n$2,500 - $25,000 | VP + Finance Controller | 5 business days\nOver $25,000 | CFO + Legal Review | 10 business days"
+  },
+  {
+    "chunk_id": "fin_procurement_limits:1",
+    "doc_id": "fin_procurement_limits",
+    "title": "Software and Vendor Procurement Policy",
+    "department": "finance",
+    "doc_type": "docx",
+    "heading_path": "Software and Vendor Procurement Policy > Security Review",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Software and Vendor Procurement Policy > Security Review]\nAny SaaS tool handling customer PII requires an InfoSec vendor assessment before contract signature."
+  },
+  {
+    "chunk_id": "fin_q1_revenue:0",
+    "doc_id": "fin_q1_revenue",
+    "title": "Q1 Financial Results Report",
+    "department": "finance",
+    "doc_type": "pdf",
+    "heading_path": "Q1 Financial Results Report > Q1 Top-Line Performance",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "text": "[Q1 Financial Results Report > Q1 Top-Line Performance]\nQ1 total revenue was $41.5 million, representing 14% year-over-year growth. Net dollar retention (NDR)\nstood at 112%."
+  },
+  {
+    "chunk_id": "fin_q1_revenue:1",
+    "doc_id": "fin_q1_revenue",
+    "title": "Q1 Financial Results Report",
+    "department": "finance",
+    "doc_type": "pdf",
+    "heading_path": "Q1 Financial Results Report > Operating Expenses",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "text": "[Q1 Financial Results Report > Operating Expenses]\nQ1 operating expenses totaled $34.2 million, driven by 18 new engineering hires."
+  },
+  {
+    "chunk_id": "fin_q2_revenue:0",
+    "doc_id": "fin_q2_revenue",
+    "title": "Q2 Financial Results Report",
+    "department": "finance",
+    "doc_type": "pdf",
+    "heading_path": "Q2 Financial Results Report > Q2 Top-Line Performance",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "text": "[Q2 Financial Results Report > Q2 Top-Line Performance]\nQ2 total revenue reached $44.8 million, up 16% year-over-year. Enterprise customer count grew from 310 to\n342."
+  },
+  {
+    "chunk_id": "fin_q2_revenue:1",
+    "doc_id": "fin_q2_revenue",
+    "title": "Q2 Financial Results Report",
+    "department": "finance",
+    "doc_type": "pdf",
+    "heading_path": "Q2 Financial Results Report > Cash Position",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "text": "[Q2 Financial Results Report > Cash Position]\nCash and cash equivalents at the end of Q2 stood at $92.4 million with zero long-term debt."
+  },
+  {
+    "chunk_id": "fin_q3_revenue:0",
+    "doc_id": "fin_q3_revenue",
+    "title": "Q3 Financial Results and Revenue Report",
+    "department": "finance",
+    "doc_type": "pdf",
+    "heading_path": "Q3 Financial Results and Revenue Report > Q3 Revenue Summary",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "text": "[Q3 Financial Results and Revenue Report > Q3 Revenue Summary]\nTotal Q3 revenue reached $48.2 million, up 18% year-over-year. Recurring SaaS ARR accounted for $41.0\nmillion of total revenue."
+  },
+  {
+    "chunk_id": "fin_q3_revenue:1",
+    "doc_id": "fin_q3_revenue",
+    "title": "Q3 Financial Results and Revenue Report",
+    "department": "finance",
+    "doc_type": "pdf",
+    "heading_path": "Q3 Financial Results and Revenue Report > Gross Margin and EBITDA",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "text": "[Q3 Financial Results and Revenue Report > Gross Margin and EBITDA]\nQ3 gross margin improved to 76.4% due to cloud infrastructure optimizations. Adjusted EBITDA was positive\n$6.1 million."
+  },
+  {
+    "chunk_id": "fin_fy26_budget:0",
+    "doc_id": "fin_fy26_budget",
+    "title": "FY2026 Annual Operating Budget",
+    "department": "finance",
+    "doc_type": "docx",
+    "heading_path": "FY2026 Annual Operating Budget > Departmental Allocations",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "text": "[FY2026 Annual Operating Budget > Departmental Allocations]\nDepartment | FY26 Budget | Headcount Cap\nEngineering | $28.5M | 145\nSales and Marketing | $19.0M | 85\nG&A (HR, Finance, Legal) | $9.5M | 42"
+  },
+  {
+    "chunk_id": "fin_fy26_budget:1",
+    "doc_id": "fin_fy26_budget",
+    "title": "FY2026 Annual Operating Budget",
+    "department": "finance",
+    "doc_type": "docx",
+    "heading_path": "FY2026 Annual Operating Budget > Travel Freeze Rule",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "text": "[FY2026 Annual Operating Budget > Travel Freeze Rule]\nNon-essential conference travel is capped at $1,500 per employee for FY2026."
+  },
+  {
+    "chunk_id": "fin_vendor_pricing:0",
+    "doc_id": "fin_vendor_pricing",
+    "title": "Enterprise Cloud and AI Vendor Discounts",
+    "department": "finance",
+    "doc_type": "md",
+    "heading_path": "Enterprise Cloud and AI Vendor Discounts > AWS Enterprise Discount",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "text": "[Enterprise Cloud and AI Vendor Discounts > AWS Enterprise Discount]\nUnder our 3-year AWS EDP agreement, the company receives an 18% flat discount on EC2 and RDS compute in exchange for a $4.2M annual commit."
+  },
+  {
+    "chunk_id": "fin_vendor_pricing:1",
+    "doc_id": "fin_vendor_pricing",
+    "title": "Enterprise Cloud and AI Vendor Discounts",
+    "department": "finance",
+    "doc_type": "md",
+    "heading_path": "Enterprise Cloud and AI Vendor Discounts > LLM API Commitments",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "text": "[Enterprise Cloud and AI Vendor Discounts > LLM API Commitments]\nWe hold a $300K annual committed spend tier with our primary model provider yielding a 22% token discount."
+  },
+  {
+    "chunk_id": "fin_board_deck_summary:0",
+    "doc_id": "fin_board_deck_summary",
+    "title": "Q3 Board of Directors Financial Summary",
+    "department": "finance",
+    "doc_type": "pdf",
+    "heading_path": "Q3 Board of Directors Financial Summary > IPO Readiness Timeline",
+    "allowed_roles": [
+      "executive"
+    ],
+    "text": "[Q3 Board of Directors Financial Summary > IPO Readiness Timeline]\nManagement targets S-1 confidential filing readiness by Q4 2027 assuming ARR crosses $250M."
+  },
+  {
+    "chunk_id": "fin_board_deck_summary:1",
+    "doc_id": "fin_board_deck_summary",
+    "title": "Q3 Board of Directors Financial Summary",
+    "department": "finance",
+    "doc_type": "pdf",
+    "heading_path": "Q3 Board of Directors Financial Summary > Strategic M&A Reserve",
+    "allowed_roles": [
+      "executive"
+    ],
+    "text": "[Q3 Board of Directors Financial Summary > Strategic M&A Reserve]\nThe Board approved a $25 million cash reserve for tuck-in AI tooling acquisitions."
+  },
+  {
+    "chunk_id": "eng_git_workflow:0",
+    "doc_id": "eng_git_workflow",
+    "title": "Git Branching and Pull Request Workflow",
+    "department": "engineering",
+    "doc_type": "md",
+    "heading_path": "Git Branching and Pull Request Workflow > Branch Naming",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Git Branching and Pull Request Workflow > Branch Naming]\nUse feature/<ticket>-short-desc or fix/<ticket>-short-desc. Direct commits to main are blocked by branch protection."
+  },
+  {
+    "chunk_id": "eng_git_workflow:1",
+    "doc_id": "eng_git_workflow",
+    "title": "Git Branching and Pull Request Workflow",
+    "department": "engineering",
+    "doc_type": "md",
+    "heading_path": "Git Branching and Pull Request Workflow > Code Review Rules",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Git Branching and Pull Request Workflow > Code Review Rules]\nEvery pull request requires at least 2 approving reviews from code owners and a green CI build before merging."
+  },
+  {
+    "chunk_id": "eng_local_dev_setup:0",
+    "doc_id": "eng_local_dev_setup",
+    "title": "Local Development Environment Setup",
+    "department": "engineering",
+    "doc_type": "md",
+    "heading_path": "Local Development Environment Setup > Prerequisites",
+    "allowed_roles": [
+      "intern",
+      "engineer",
+      "executive"
+    ],
+    "text": "[Local Development Environment Setup > Prerequisites]\nInstall Python 3.12+, Docker Desktop, and Node.js 20 LTS. Run 'make bootstrap' in the monorepo root to seed local Postgres and Redis."
+  },
+  {
+    "chunk_id": "eng_local_dev_setup:1",
+    "doc_id": "eng_local_dev_setup",
+    "title": "Local Development Environment Setup",
+    "department": "engineering",
+    "doc_type": "md",
+    "heading_path": "Local Development Environment Setup > Running Tests",
+    "allowed_roles": [
+      "intern",
+      "engineer",
+      "executive"
+    ],
+    "text": "[Local Development Environment Setup > Running Tests]\nExecute 'pytest -q' for unit tests. Integration tests require Docker containers running via 'docker compose up -d'."
+  },
+  {
+    "chunk_id": "eng_api_rate_limits:0",
+    "doc_id": "eng_api_rate_limits",
+    "title": "Public API Rate Limits and SLA Tiers",
+    "department": "engineering",
+    "doc_type": "docx",
+    "heading_path": "Public API Rate Limits and SLA Tiers > Rate Limit Tiers",
+    "allowed_roles": [
+      "intern",
+      "engineer",
+      "employee",
+      "executive"
+    ],
+    "text": "[Public API Rate Limits and SLA Tiers > Rate Limit Tiers]\nPlan | Requests per Minute | Burst Limit | Uptime SLA\nFree | 60 rpm | 100 | 99.0%\nPro | 600 rpm | 1,000 | 99.9%\nEnterprise | 5,000 rpm | 10,000 | 99.99%"
+  },
+  {
+    "chunk_id": "eng_api_rate_limits:1",
+    "doc_id": "eng_api_rate_limits",
+    "title": "Public API Rate Limits and SLA Tiers",
+    "department": "engineering",
+    "doc_type": "docx",
+    "heading_path": "Public API Rate Limits and SLA Tiers > Retry Headers",
+    "allowed_roles": [
+      "intern",
+      "engineer",
+      "employee",
+      "executive"
+    ],
+    "text": "[Public API Rate Limits and SLA Tiers > Retry Headers]\nWhen a client receives HTTP 429, it must respect the 'Retry-After' header before retrying."
+  },
+  {
+    "chunk_id": "eng_incident_runbook:0",
+    "doc_id": "eng_incident_runbook",
+    "title": "Production Incident Response Runbook",
+    "department": "engineering",
+    "doc_type": "md",
+    "heading_path": "Production Incident Response Runbook > Severity Definitions",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ],
+    "text": "[Production Incident Response Runbook > Severity Definitions]\nSEV-1 means complete customer-facing outage or data loss; response SLA is 15 minutes. SEV-2 means degraded performance affecting >10% of users; response SLA is 30 minutes."
+  },
+  {
+    "chunk_id": "eng_incident_runbook:1",
+    "doc_id": "eng_incident_runbook",
+    "title": "Production Incident Response Runbook",
+    "department": "engineering",
+    "doc_type": "md",
+    "heading_path": "Production Incident Response Runbook > Escalation Path",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ],
+    "text": "[Production Incident Response Runbook > Escalation Path]\nPage the primary on-call engineer via PagerDuty. If unacknowledged after 10 minutes, PagerDuty auto-escalates to the VP of Engineering."
+  },
+  {
+    "chunk_id": "eng_postmortem_auth:0",
+    "doc_id": "eng_postmortem_auth",
+    "title": "Postmortem: October Auth Token Outage",
+    "department": "engineering",
+    "doc_type": "pdf",
+    "heading_path": "Postmortem: October Auth Token Outage > Incident Summary",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ],
+    "text": "[Postmortem: October Auth Token Outage > Incident Summary]\nOn October 14, a misconfigured Redis eviction policy dropped active JWT refresh tokens for 42 minutes,\nimpacting 18% of EU users."
+  },
+  {
+    "chunk_id": "eng_postmortem_auth:1",
+    "doc_id": "eng_postmortem_auth",
+    "title": "Postmortem: October Auth Token Outage",
+    "department": "engineering",
+    "doc_type": "pdf",
+    "heading_path": "Postmortem: October Auth Token Outage > Action Items",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ],
+    "text": "[Postmortem: October Auth Token Outage > Action Items]\nMoved session tokens to a dedicated Redis cluster with 'noeviction' policy and added synthetic login probes\nevery 60 seconds."
+  },
+  {
+    "chunk_id": "eng_security_architecture:0",
+    "doc_id": "eng_security_architecture",
+    "title": "Secrets Management and Encryption Architecture",
+    "department": "engineering",
+    "doc_type": "docx",
+    "heading_path": "Secrets Management and Encryption Architecture > Encryption Standards",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ],
+    "text": "[Secrets Management and Encryption Architecture > Encryption Standards]\nAll customer data at rest is encrypted with AES-256-GCM using AWS KMS customer-managed keys. Data in transit enforces TLS 1.3."
+  },
+  {
+    "chunk_id": "eng_security_architecture:1",
+    "doc_id": "eng_security_architecture",
+    "title": "Secrets Management and Encryption Architecture",
+    "department": "engineering",
+    "doc_type": "docx",
+    "heading_path": "Secrets Management and Encryption Architecture > Secret Rotation",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ],
+    "text": "[Secrets Management and Encryption Architecture > Secret Rotation]\nProduction database credentials and API signing keys rotate automatically every 30 days via HashiCorp Vault."
+  },
+  {
+    "chunk_id": "eng_cloud_costs:0",
+    "doc_id": "eng_cloud_costs",
+    "title": "Q3 Cloud Infrastructure Cost Breakdown",
+    "department": "engineering",
+    "doc_type": "pdf",
+    "heading_path": "Q3 Cloud Infrastructure Cost Breakdown > Monthly Spend by Service",
+    "allowed_roles": [
+      "engineer",
+      "finance",
+      "executive"
+    ],
+    "text": "[Q3 Cloud Infrastructure Cost Breakdown > Monthly Spend by Service]\nService | Monthly Cost | Share\nEKS Kubernetes Compute | $142,000 | 52%\nRDS PostgreSQL | $68,000 | 25%\nS3 and CloudFront | $35,000 | 13%\nObservability (Datadog) | $27,000 | 10%"
+  },
+  {
+    "chunk_id": "eng_cloud_costs:1",
+    "doc_id": "eng_cloud_costs",
+    "title": "Q3 Cloud Infrastructure Cost Breakdown",
+    "department": "engineering",
+    "doc_type": "pdf",
+    "heading_path": "Q3 Cloud Infrastructure Cost Breakdown > Optimization Target",
+    "allowed_roles": [
+      "engineer",
+      "finance",
+      "executive"
+    ],
+    "text": "[Q3 Cloud Infrastructure Cost Breakdown > Optimization Target]\nMigrating batch ML jobs to Spot instances is projected to save $22,000 per month in Q4."
+  },
+  {
+    "chunk_id": "eng_db_migration:0",
+    "doc_id": "eng_db_migration",
+    "title": "Zero-Downtime Database Migration Guide",
+    "department": "engineering",
+    "doc_type": "md",
+    "heading_path": "Zero-Downtime Database Migration Guide > Expand and Contract Pattern",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ],
+    "text": "[Zero-Downtime Database Migration Guide > Expand and Contract Pattern]\nNever drop or rename a column in a single deployment. First add the new column, dual-write in application code, backfill historical rows, and drop the old column in a subsequent release."
+  },
+  {
+    "chunk_id": "eng_db_migration:1",
+    "doc_id": "eng_db_migration",
+    "title": "Zero-Downtime Database Migration Guide",
+    "department": "engineering",
+    "doc_type": "md",
+    "heading_path": "Zero-Downtime Database Migration Guide > Lock Timeout Guard",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ],
+    "text": "[Zero-Downtime Database Migration Guide > Lock Timeout Guard]\nEvery Alembic migration must set 'SET lock_timeout = 2000ms' to prevent blocking production queries."
+  },
+  {
+    "chunk_id": "legal_code_of_conduct:0",
+    "doc_id": "legal_code_of_conduct",
+    "title": "Company Code of Conduct and Ethics",
+    "department": "legal",
+    "doc_type": "md",
+    "heading_path": "Company Code of Conduct and Ethics > Conflict of Interest",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Company Code of Conduct and Ethics > Conflict of Interest]\nEmployees and interns must disclose any outside consulting work or financial interest exceeding 5% in a vendor or competitor to Legal."
+  },
+  {
+    "chunk_id": "legal_code_of_conduct:1",
+    "doc_id": "legal_code_of_conduct",
+    "title": "Company Code of Conduct and Ethics",
+    "department": "legal",
+    "doc_type": "md",
+    "heading_path": "Company Code of Conduct and Ethics > Anti-Harassment",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Company Code of Conduct and Ethics > Anti-Harassment]\nThe company enforces a zero-tolerance policy for harassment or discrimination. Violations can be reported anonymously via EthicsPoint."
+  },
+  {
+    "chunk_id": "legal_acceptable_use:0",
+    "doc_id": "legal_acceptable_use",
+    "title": "IT Acceptable Use Policy",
+    "department": "legal",
+    "doc_type": "pdf",
+    "heading_path": "IT Acceptable Use Policy > Company Devices",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[IT Acceptable Use Policy > Company Devices]\nCompany laptops may not be used for cryptocurrency mining, torrenting, or unauthorized penetration testing.\nPublic generative AI tools must never receive raw customer PII."
+  },
+  {
+    "chunk_id": "legal_acceptable_use:1",
+    "doc_id": "legal_acceptable_use",
+    "title": "IT Acceptable Use Policy",
+    "department": "legal",
+    "doc_type": "pdf",
+    "heading_path": "IT Acceptable Use Policy > USB Storage",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[IT Acceptable Use Policy > USB Storage]\nUnencrypted USB flash drives are blocked by endpoint protection software on all corporate machines."
+  },
+  {
+    "chunk_id": "legal_nda_guide:0",
+    "doc_id": "legal_nda_guide",
+    "title": "Mutual NDA and Confidentiality Guidelines",
+    "department": "legal",
+    "doc_type": "docx",
+    "heading_path": "Mutual NDA and Confidentiality Guidelines > Standard NDA Term",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Mutual NDA and Confidentiality Guidelines > Standard NDA Term]\nOur standard Mutual NDA carries a 3-year confidentiality obligation from the date of disclosure, with trade secrets protected indefinitely."
+  },
+  {
+    "chunk_id": "legal_nda_guide:1",
+    "doc_id": "legal_nda_guide",
+    "title": "Mutual NDA and Confidentiality Guidelines",
+    "department": "legal",
+    "doc_type": "docx",
+    "heading_path": "Mutual NDA and Confidentiality Guidelines > Signing Authority",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ],
+    "text": "[Mutual NDA and Confidentiality Guidelines > Signing Authority]\nOnly Directors, VPs, and Legal Counsel are authorized to countersign customer or vendor NDAs."
+  },
+  {
+    "chunk_id": "legal_gdpr_retention:0",
+    "doc_id": "legal_gdpr_retention",
+    "title": "GDPR Data Retention and Deletion Policy",
+    "department": "legal",
+    "doc_type": "md",
+    "heading_path": "GDPR Data Retention and Deletion Policy > Retention Schedule",
+    "allowed_roles": [
+      "legal",
+      "engineer",
+      "hr",
+      "executive"
+    ],
+    "text": "[GDPR Data Retention and Deletion Policy > Retention Schedule]\n| Data Category | Retention Period | Deletion Method |\n| --- | --- | --- |\n| Customer Account Data | Active + 30 days post-churn | Hard delete + KMS shred |\n| Application Audit Logs | 365 days | Automated S3 lifecycle |\n| Candidate Resumes | 24 months | ATS purge |"
+  },
+  {
+    "chunk_id": "legal_gdpr_retention:1",
+    "doc_id": "legal_gdpr_retention",
+    "title": "GDPR Data Retention and Deletion Policy",
+    "department": "legal",
+    "doc_type": "md",
+    "heading_path": "GDPR Data Retention and Deletion Policy > DSAR SLA",
+    "allowed_roles": [
+      "legal",
+      "engineer",
+      "hr",
+      "executive"
+    ],
+    "text": "[GDPR Data Retention and Deletion Policy > DSAR SLA]\nData Subject Access Requests (DSAR) and right-to-erasure requests must be fulfilled within 30 calendar days."
+  },
+  {
+    "chunk_id": "legal_soc2_checklist:0",
+    "doc_id": "legal_soc2_checklist",
+    "title": "SOC 2 Type II Compliance Controls",
+    "department": "legal",
+    "doc_type": "pdf",
+    "heading_path": "SOC 2 Type II Compliance Controls > Access Reviews",
+    "allowed_roles": [
+      "legal",
+      "engineer",
+      "executive"
+    ],
+    "text": "[SOC 2 Type II Compliance Controls > Access Reviews]\nQuarterly user access reviews for AWS, GitHub, and production databases must be completed and signed off\nby system owners."
+  },
+  {
+    "chunk_id": "legal_soc2_checklist:1",
+    "doc_id": "legal_soc2_checklist",
+    "title": "SOC 2 Type II Compliance Controls",
+    "department": "legal",
+    "doc_type": "pdf",
+    "heading_path": "SOC 2 Type II Compliance Controls > Background Checks",
+    "allowed_roles": [
+      "legal",
+      "engineer",
+      "executive"
+    ],
+    "text": "[SOC 2 Type II Compliance Controls > Background Checks]\nCriminal and employment background checks are mandatory prior to Day 1 for all full-time hires and\ncontractors with production access."
+  },
+  {
+    "chunk_id": "legal_dpa_template:0",
+    "doc_id": "legal_dpa_template",
+    "title": "Enterprise Customer DPA Summary",
+    "department": "legal",
+    "doc_type": "docx",
+    "heading_path": "Enterprise Customer DPA Summary > Subprocessors",
+    "allowed_roles": [
+      "legal",
+      "finance",
+      "executive"
+    ],
+    "text": "[Enterprise Customer DPA Summary > Subprocessors]\nWe maintain an up-to-date subprocessor list (AWS, Snowflake, Stripe) and provide customers 30 days advance notice before adding new subprocessors."
+  },
+  {
+    "chunk_id": "legal_dpa_template:1",
+    "doc_id": "legal_dpa_template",
+    "title": "Enterprise Customer DPA Summary",
+    "department": "legal",
+    "doc_type": "docx",
+    "heading_path": "Enterprise Customer DPA Summary > Breach Notification",
+    "allowed_roles": [
+      "legal",
+      "finance",
+      "executive"
+    ],
+    "text": "[Enterprise Customer DPA Summary > Breach Notification]\nIn the event of a confirmed personal data breach, Legal will notify affected enterprise customers within 48 hours."
+  },
+  {
+    "chunk_id": "legal_patent_strategy:0",
+    "doc_id": "legal_patent_strategy",
+    "title": "2026 Patent Filing and IP Strategy",
+    "department": "legal",
+    "doc_type": "pdf",
+    "heading_path": "2026 Patent Filing and IP Strategy > Core Filings",
+    "allowed_roles": [
+      "legal",
+      "executive"
+    ],
+    "text": "[2026 Patent Filing and IP Strategy > Core Filings]\nLegal is filing 4 utility patents in 2026 covering hybrid permission-aware vector indexing and low-latency\nstream deduplication."
+  },
+  {
+    "chunk_id": "legal_patent_strategy:1",
+    "doc_id": "legal_patent_strategy",
+    "title": "2026 Patent Filing and IP Strategy",
+    "department": "legal",
+    "doc_type": "pdf",
+    "heading_path": "2026 Patent Filing and IP Strategy > Inventor Bonus",
+    "allowed_roles": [
+      "legal",
+      "executive"
+    ],
+    "text": "[2026 Patent Filing and IP Strategy > Inventor Bonus]\nEngineers named on a granted utility patent receive a $5,000 bonus upon filing and $5,000 upon grant."
+  },
+  {
+    "chunk_id": "legal_pending_litigation:0",
+    "doc_id": "legal_pending_litigation",
+    "title": "Confidential Pending Litigation Summary",
+    "department": "legal",
+    "doc_type": "docx",
+    "heading_path": "Confidential Pending Litigation Summary > Active Patent Dispute",
+    "allowed_roles": [
+      "executive"
+    ],
+    "text": "[Confidential Pending Litigation Summary > Active Patent Dispute]\nAcme Corp filed a preliminary patent infringement claim in Q2 regarding distributed workflow caching. Outside counsel estimates settlement exposure under $1.2 million."
+  },
+  {
+    "chunk_id": "legal_pending_litigation:1",
+    "doc_id": "legal_pending_litigation",
+    "title": "Confidential Pending Litigation Summary",
+    "department": "legal",
+    "doc_type": "docx",
+    "heading_path": "Confidential Pending Litigation Summary > Discovery Hold",
+    "allowed_roles": [
+      "executive"
+    ],
+    "text": "[Confidential Pending Litigation Summary > Discovery Hold]\nA legal preservation hold is active for all engineering emails referencing 'cache-v2' between January 2024 and March 2025."
+  }
+]

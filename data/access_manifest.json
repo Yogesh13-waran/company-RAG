@@ -1,0 +1,378 @@
+{
+  "hr_onboarding_guide": {
+    "title": "New Hire and Intern Onboarding Guide",
+    "department": "hr",
+    "format": "md",
+    "file_path": "data/hr/hr_onboarding_guide.md",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ]
+  },
+  "hr_travel_policy": {
+    "title": "Travel and Expense Policy",
+    "department": "hr",
+    "format": "md",
+    "file_path": "data/hr/hr_travel_policy.md",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ]
+  },
+  "hr_pto_leave_policy": {
+    "title": "Paid Time Off and Leave Policy",
+    "department": "hr",
+    "format": "docx",
+    "file_path": "data/hr/hr_pto_leave_policy.docx",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ]
+  },
+  "hr_remote_work_policy": {
+    "title": "Hybrid and Remote Work Policy",
+    "department": "hr",
+    "format": "pdf",
+    "file_path": "data/hr/hr_remote_work_policy.pdf",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ]
+  },
+  "hr_benefits_health": {
+    "title": "Health Insurance and Wellness Benefits",
+    "department": "hr",
+    "format": "md",
+    "file_path": "data/hr/hr_benefits_health.md",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ]
+  },
+  "hr_performance_rubric": {
+    "title": "Annual Performance Review Rubric",
+    "department": "hr",
+    "format": "docx",
+    "file_path": "data/hr/hr_performance_rubric.docx",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ]
+  },
+  "hr_salary_bands": {
+    "title": "2026 Compensation and Salary Bands",
+    "department": "hr",
+    "format": "pdf",
+    "file_path": "data/hr/hr_salary_bands.pdf",
+    "allowed_roles": [
+      "hr",
+      "executive"
+    ]
+  },
+  "hr_executive_severance": {
+    "title": "Executive Severance and Retention Policy",
+    "department": "hr",
+    "format": "docx",
+    "file_path": "data/hr/hr_executive_severance.docx",
+    "allowed_roles": [
+      "executive"
+    ]
+  },
+  "fin_expense_faq": {
+    "title": "Expense Reimbursement FAQ",
+    "department": "finance",
+    "format": "md",
+    "file_path": "data/finance/fin_expense_faq.md",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ]
+  },
+  "fin_procurement_limits": {
+    "title": "Software and Vendor Procurement Policy",
+    "department": "finance",
+    "format": "docx",
+    "file_path": "data/finance/fin_procurement_limits.docx",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ]
+  },
+  "fin_q1_revenue": {
+    "title": "Q1 Financial Results Report",
+    "department": "finance",
+    "format": "pdf",
+    "file_path": "data/finance/fin_q1_revenue.pdf",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ]
+  },
+  "fin_q2_revenue": {
+    "title": "Q2 Financial Results Report",
+    "department": "finance",
+    "format": "pdf",
+    "file_path": "data/finance/fin_q2_revenue.pdf",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ]
+  },
+  "fin_q3_revenue": {
+    "title": "Q3 Financial Results and Revenue Report",
+    "department": "finance",
+    "format": "pdf",
+    "file_path": "data/finance/fin_q3_revenue.pdf",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ]
+  },
+  "fin_fy26_budget": {
+    "title": "FY2026 Annual Operating Budget",
+    "department": "finance",
+    "format": "docx",
+    "file_path": "data/finance/fin_fy26_budget.docx",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ]
+  },
+  "fin_vendor_pricing": {
+    "title": "Enterprise Cloud and AI Vendor Discounts",
+    "department": "finance",
+    "format": "md",
+    "file_path": "data/finance/fin_vendor_pricing.md",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ]
+  },
+  "fin_board_deck_summary": {
+    "title": "Q3 Board of Directors Financial Summary",
+    "department": "finance",
+    "format": "pdf",
+    "file_path": "data/finance/fin_board_deck_summary.pdf",
+    "allowed_roles": [
+      "executive"
+    ]
+  },
+  "eng_git_workflow": {
+    "title": "Git Branching and Pull Request Workflow",
+    "department": "engineering",
+    "format": "md",
+    "file_path": "data/engineering/eng_git_workflow.md",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ]
+  },
+  "eng_local_dev_setup": {
+    "title": "Local Development Environment Setup",
+    "department": "engineering",
+    "format": "md",
+    "file_path": "data/engineering/eng_local_dev_setup.md",
+    "allowed_roles": [
+      "intern",
+      "engineer",
+      "executive"
+    ]
+  },
+  "eng_api_rate_limits": {
+    "title": "Public API Rate Limits and SLA Tiers",
+    "department": "engineering",
+    "format": "docx",
+    "file_path": "data/engineering/eng_api_rate_limits.docx",
+    "allowed_roles": [
+      "intern",
+      "engineer",
+      "employee",
+      "executive"
+    ]
+  },
+  "eng_incident_runbook": {
+    "title": "Production Incident Response Runbook",
+    "department": "engineering",
+    "format": "md",
+    "file_path": "data/engineering/eng_incident_runbook.md",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ]
+  },
+  "eng_postmortem_auth": {
+    "title": "Postmortem: October Auth Token Outage",
+    "department": "engineering",
+    "format": "pdf",
+    "file_path": "data/engineering/eng_postmortem_auth.pdf",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ]
+  },
+  "eng_security_architecture": {
+    "title": "Secrets Management and Encryption Architecture",
+    "department": "engineering",
+    "format": "docx",
+    "file_path": "data/engineering/eng_security_architecture.docx",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ]
+  },
+  "eng_cloud_costs": {
+    "title": "Q3 Cloud Infrastructure Cost Breakdown",
+    "department": "engineering",
+    "format": "pdf",
+    "file_path": "data/engineering/eng_cloud_costs.pdf",
+    "allowed_roles": [
+      "engineer",
+      "finance",
+      "executive"
+    ]
+  },
+  "eng_db_migration": {
+    "title": "Zero-Downtime Database Migration Guide",
+    "department": "engineering",
+    "format": "md",
+    "file_path": "data/engineering/eng_db_migration.md",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ]
+  },
+  "legal_code_of_conduct": {
+    "title": "Company Code of Conduct and Ethics",
+    "department": "legal",
+    "format": "md",
+    "file_path": "data/legal/legal_code_of_conduct.md",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ]
+  },
+  "legal_acceptable_use": {
+    "title": "IT Acceptable Use Policy",
+    "department": "legal",
+    "format": "pdf",
+    "file_path": "data/legal/legal_acceptable_use.pdf",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ]
+  },
+  "legal_nda_guide": {
+    "title": "Mutual NDA and Confidentiality Guidelines",
+    "department": "legal",
+    "format": "docx",
+    "file_path": "data/legal/legal_nda_guide.docx",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ]
+  },
+  "legal_gdpr_retention": {
+    "title": "GDPR Data Retention and Deletion Policy",
+    "department": "legal",
+    "format": "md",
+    "file_path": "data/legal/legal_gdpr_retention.md",
+    "allowed_roles": [
+      "legal",
+      "engineer",
+      "hr",
+      "executive"
+    ]
+  },
+  "legal_soc2_checklist": {
+    "title": "SOC 2 Type II Compliance Controls",
+    "department": "legal",
+    "format": "pdf",
+    "file_path": "data/legal/legal_soc2_checklist.pdf",
+    "allowed_roles": [
+      "legal",
+      "engineer",
+      "executive"
+    ]
+  },
+  "legal_dpa_template": {
+    "title": "Enterprise Customer DPA Summary",
+    "department": "legal",
+    "format": "docx",
+    "file_path": "data/legal/legal_dpa_template.docx",
+    "allowed_roles": [
+      "legal",
+      "finance",
+      "executive"
+    ]
+  },
+  "legal_patent_strategy": {
+    "title": "2026 Patent Filing and IP Strategy",
+    "department": "legal",
+    "format": "pdf",
+    "file_path": "data/legal/legal_patent_strategy.pdf",
+    "allowed_roles": [
+      "legal",
+      "executive"
+    ]
+  },
+  "legal_pending_litigation": {
+    "title": "Confidential Pending Litigation Summary",
+    "department": "legal",
+    "format": "docx",
+    "file_path": "data/legal/legal_pending_litigation.docx"
+  }
+}

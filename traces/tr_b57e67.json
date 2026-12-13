@@ -1,0 +1,79 @@
+{
+  "trace_id": "tr_b57e67",
+  "question": "What is the base salary range for an L5 Senior engineer?",
+  "user_role": "hr",
+  "access_filter": {
+    "role": "hr",
+    "chroma_where": {
+      "role_hr": true
+    }
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "hr_salary_bands:0",
+      "doc_id": "hr_salary_bands",
+      "semantic_score": 0.7572,
+      "bm25_score": 11.0678,
+      "rrf_score": 0.032787
+    },
+    {
+      "chunk_id": "hr_salary_bands:1",
+      "doc_id": "hr_salary_bands",
+      "semantic_score": 0.4575,
+      "bm25_score": 5.0637,
+      "rrf_score": 0.032002
+    },
+    {
+      "chunk_id": "hr_travel_policy:2",
+      "doc_id": "hr_travel_policy",
+      "semantic_score": 0.178,
+      "bm25_score": 2.9857,
+      "rrf_score": 0.03031
+    },
+    {
+      "chunk_id": "hr_onboarding_guide:1",
+      "doc_id": "hr_onboarding_guide",
+      "semantic_score": 0.1087,
+      "bm25_score": 3.2004,
+      "rrf_score": 0.028958
+    },
+    {
+      "chunk_id": "hr_remote_work_policy:0",
+      "doc_id": "hr_remote_work_policy",
+      "semantic_score": 0.1781,
+      "bm25_score": 0.8419,
+      "rrf_score": 0.02885
+    }
+  ],
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You are a strict company Q&A assistant.\nAnswer the user's question using ONLY the numbered context chunks below.\nRules:\n1. Every factual claim MUST cite its chunk number in brackets, like [1] or [2].\n2. If the context does not contain enough information to answer, set \"grounded\": false, \"used_refs\": [], and \"answer\": \"I don't have enough information to answer that.\"\n3. Never guess, extrapolate, or mention documents that are not in the context.\n4. Respond with valid JSON ONLY matching this exact schema:\n{\"answer\": \"string\", \"used_refs\": [1], \"grounded\": true}"
+    },
+    {
+      "role": "user",
+      "content": "Context:\n[1] (doc_id=hr_salary_bands, chunk_id=hr_salary_bands:0, title=2026 Compensation and Salary Bands)\n[2026 Compensation and Salary Bands > Engineering Salary Bands]\nLevel | Base Min | Base Mid | Base Max | Equity Target\nL3 Junior | $115,000 | $130,000 | $145,000 | 0.02%\nL4 Mid | $145,000 | $165,000 | $185,000 | 0.05%\nL5 Senior | $180,000 | $205,000 | $230,000 | 0.10%\nL6 Staff | $220,000 | $250,000 | $280,000 | 0.20%\n\n[2] (doc_id=hr_salary_bands, chunk_id=hr_salary_bands:1, title=2026 Compensation and Salary Bands)\n[2026 Compensation and Salary Bands > Bonus Structure]\nAnnual target bonus is 10% for L3-L4 and 15% for L5-L6, tied 70% to company ARR goals and 30% to\nindividual performance.\n\n[3] (doc_id=hr_travel_policy, chunk_id=hr_travel_policy:2, title=Travel and Expense Policy)\n[Travel and Expense Policy > Flights and Lodging]\nEconomy class is mandatory for flights under 6 hours. Premium economy is permitted for international flights over 6 hours with director approval. Hotel rates are capped at $250 per night in tier-1 cities.\n\n[4] (doc_id=hr_onboarding_guide, chunk_id=hr_onboarding_guide:1, title=New Hire and Intern Onboarding Guide)\n[New Hire and Intern Onboarding Guide > Office Wi-Fi and Tools]\nConnect to the corporate network 'CorpNet-5G' using your SSO credentials. Guest Wi-Fi 'CorpGuest' is available for visitors and resets every 24 hours.\n\n[5] (doc_id=hr_remote_work_policy, chunk_id=hr_remote_work_policy:0, title=Hybrid and Remote Work Policy)\n[Hybrid and Remote Work Policy > Core Collaboration Hours]\nAll team members, including interns, must be available online between 10:00 AM and 3:00 PM in their team's\nprimary time zone. Hybrid employees work from the office Tuesday through Thursday.\n\nQuestion: What is the base salary range for an L5 Senior engineer?"
+    }
+  ],
+  "response": {
+    "question": "What is the base salary range for an L5 Senior engineer?",
+    "user_role": "hr",
+    "answer": "$180,000 - $230,000",
+    "citations": [
+      {
+        "ref": 1,
+        "doc_id": "hr_salary_bands",
+        "title": "2026 Compensation and Salary Bands",
+        "chunk_id": "hr_salary_bands:0",
+        "excerpt": "[2026 Compensation and Salary Bands > Engineering Salary Bands]\nLevel | Base Min | Base Mid | Base Max | Equity Target\nL3 Junior | $115,000 | $130,000 | $145,000 | 0.02%\nL4 Mid | $145,000 | $165,000 | $185,000 | 0.05%\nL5"
+      }
+    ],
+    "grounded": true,
+    "trace_id": "tr_b57e67"
+  },
+  "latency_ms": {
+    "retrieval_ms": 13.42,
+    "llm_ms": 2706.85,
+    "total_ms": 2720.33
+  }
+}
